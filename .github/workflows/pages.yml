@@ -50,6 +50,23 @@ jobs:
         # A failed screenshot should not stop new data from going live.
         continue-on-error: true
         run: python scripts/screenshot.py "$RUNNER_TEMP/site" --lang zh-TW --width 1280
+      - name: Check that switching language moves nothing
+        id: layout
+        continue-on-error: true
+        run: |
+          mkdir -p "$RUNNER_TEMP/shots"
+          for l in zh-TW en ja ko; do
+            python scripts/screenshot.py "$RUNNER_TEMP/site" --lang "$l" --out "$RUNNER_TEMP/shots/calendar-$l.png"
+          done
+          python scripts/check_layout.py "$RUNNER_TEMP/site" | tee "$RUNNER_TEMP/shots/layout-check.txt"
+      - name: Keep the four screenshots and the layout report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: layout-check
+          path: ${{ runner.temp }}/shots
+          if-no-files-found: ignore
+          retention-days: 14
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

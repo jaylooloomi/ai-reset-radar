@@ -20,8 +20,8 @@
   <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img alt="線上頁面" src="https://img.shields.io/badge/線上頁面-GitHub%20Pages-222?logo=github"></a>
   <a href="../../actions/workflows/pages.yml"><img alt="資料檢查" src="https://github.com/jaylooloomi/ai-reset-radar/actions/workflows/pages.yml/badge.svg"></a>
   <img alt="Codex" src="https://img.shields.io/badge/Codex-追蹤中-10a37f?logo=openai&logoColor=white">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-追蹤中-d97757?logo=anthropic&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-追蹤中-4285f4?logo=googlegemini&logoColor=white">
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-追蹤中-7c3aed?logo=anthropic&logoColor=white">
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-追蹤中-f59e0b?logo=googlegemini&logoColor=white">
   <img alt="時區" src="https://img.shields.io/badge/時區-Asia%2FTaipei-555">
   <a href="LICENSE"><img alt="授權 MIT" src="https://img.shields.io/badge/授權-MIT-blue"></a>
 </p>

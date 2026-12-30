@@ -20,8 +20,8 @@
   <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img alt="Live page" src="https://img.shields.io/badge/live-GitHub%20Pages-222?logo=github"></a>
   <a href="../../actions/workflows/pages.yml"><img alt="Validate data" src="https://github.com/jaylooloomi/ai-reset-radar/actions/workflows/pages.yml/badge.svg"></a>
   <img alt="Codex" src="https://img.shields.io/badge/Codex-tracked-10a37f?logo=openai&logoColor=white">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-tracked-d97757?logo=anthropic&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-tracked-4285f4?logo=googlegemini&logoColor=white">
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-tracked-7c3aed?logo=anthropic&logoColor=white">
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-tracked-f59e0b?logo=googlegemini&logoColor=white">
   <img alt="Time zone" src="https://img.shields.io/badge/time%20zone-Asia%2FTaipei-555">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
 </p>

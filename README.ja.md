@@ -20,8 +20,8 @@
   <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img alt="公開ページ" src="https://img.shields.io/badge/公開ページ-GitHub%20Pages-222?logo=github"></a>
   <a href="../../actions/workflows/pages.yml"><img alt="データ検証" src="https://github.com/jaylooloomi/ai-reset-radar/actions/workflows/pages.yml/badge.svg"></a>
   <img alt="Codex" src="https://img.shields.io/badge/Codex-追跡中-10a37f?logo=openai&logoColor=white">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-追跡中-d97757?logo=anthropic&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-追跡中-4285f4?logo=googlegemini&logoColor=white">
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-追跡中-7c3aed?logo=anthropic&logoColor=white">
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-追跡中-f59e0b?logo=googlegemini&logoColor=white">
   <a href="LICENSE"><img alt="ライセンス MIT" src="https://img.shields.io/badge/ライセンス-MIT-blue"></a>
 </p>
 

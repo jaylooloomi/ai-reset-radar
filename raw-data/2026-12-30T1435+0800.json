@@ -1,0 +1,425 @@
+{
+  "$schema": "../data/resets.schema.json",
+  "schema_version": 1,
+  "updated_at": "2026-12-30T06:35:00Z",
+  "display_timezone": "Asia/Taipei",
+  "providers": {
+    "codex": {
+      "name": "Codex",
+      "vendor": "OpenAI",
+      "color": "#10a37f"
+    },
+    "claude": {
+      "name": "Claude",
+      "vendor": "Anthropic",
+      "color": "#7c3aed"
+    },
+    "gemini": {
+      "name": "Gemini (Antigravity)",
+      "vendor": "Google",
+      "color": "#f59e0b"
+    }
+  },
+  "events": [
+    {
+      "id": "gemini-2026-12-01-reset",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-01T06:19:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度全員重置",
+        "en": "Antigravity Gemini quota reset for all users",
+        "ja": "Antigravity の Gemini 枠を全ユーザーでリセット",
+        "ko": "Antigravity Gemini 한도 전체 사용자 리셋"
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2127648858826223888",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-02-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-02T04:44:12Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 用量重置（傳播較慢）",
+        "en": "Codex usage reset (slow propagation)",
+        "ja": "Codex 利用枠リセット（反映に時間がかかった）",
+        "ko": "Codex 사용량 리셋(반영 지연)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2127987172976529572",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-03-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-03T07:47:17Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 用量重置（連續第二天）",
+        "en": "Codex usage reset (second day in a row)",
+        "ja": "Codex 利用枠リセット（2 日連続）",
+        "ko": "Codex 사용량 리셋(이틀 연속)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2128395632465576043",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "gemini-2026-12-05-reset",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-05T22:05:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度全員重置",
+        "en": "Antigravity Gemini quota reset for all users",
+        "ja": "Antigravity の Gemini 枠を全ユーザーでリセット",
+        "ko": "Antigravity Gemini 한도 전체 사용자 리셋"
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2129336314948681895",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-12-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-12T04:09:55Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 用量重置（新模型發布日）",
+        "en": "Codex usage reset (model launch day)",
+        "ja": "Codex 利用枠リセット（新モデル公開日）",
+        "ko": "Codex 사용량 리셋(새 모델 출시일)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2131602423676641488",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-14-staged-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-14T18:16:00Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 分批重置（Chat 與 Work 額度合併）",
+        "en": "Codex staged reset (Chat and Work limits merged)",
+        "ja": "Codex 段階的リセット（Chat と Work の枠を統合）",
+        "ko": "Codex 단계적 리셋(Chat·Work 한도 통합)"
+      },
+      "note": {
+        "zh-TW": "分批推送，各帳號收到的時間有先後。",
+        "en": "Rolled out account by account, so some accounts got it later.",
+        "ja": "アカウントごとに順次反映され、反映時期に差があります。",
+        "ko": "계정별로 순차 적용되어 적용 시점이 다릅니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2132540349994438860",
+        "https://opentherank.com/codex-reset/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-12-18-helium",
+      "provider": "gemini",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-18T17:44:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity 開放 Gemini Helium（非重置）",
+        "en": "Gemini Helium available in Antigravity (not a reset)",
+        "ja": "Antigravity で Gemini Helium が利用可能に（リセットではない）",
+        "ko": "Antigravity에서 Gemini Helium 제공 시작(리셋 아님)"
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2133981701261189459",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-19-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-19T22:21:11Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 假期用量重置",
+        "en": "Codex holiday usage reset",
+        "ja": "Codex 年末リセット",
+        "ko": "Codex 연휴 리셋"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2134413765903069224",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "claude-2026-holiday-2x",
+      "provider": "claude",
+      "type": "double_usage",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-21T19:00:00Z",
+      "end": "2027-01-04T00:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Claude 假期雙倍用量（符合資格的方案）",
+        "en": "Claude holiday 2x usage (eligible plans)",
+        "ja": "Claude 年末年始 2 倍利用（対象プランのみ）",
+        "ko": "Claude 연휴 2배 사용량(대상 요금제)"
+      },
+      "note": {
+        "zh-TW": "限 12/21 10:00 PT 前建立的 Pro、Max、Ultra、Team 與座位制 Enterprise；詳見官方條款。",
+        "en": "Pro, Max, Ultra, Team and seat-based Enterprise created before Dec 21, 10:00 AM PT. See official terms.",
+        "ja": "12/21 10:00 PT より前に作成された Pro、Max、Ultra、Team、席数制 Enterprise が対象。詳細は公式規約を参照。",
+        "ko": "12/21 10:00 PT 이전에 생성된 Pro, Max, Ultra, Team 및 좌석제 Enterprise 대상. 자세한 내용은 공식 약관 참조."
+      },
+      "source_urls": [
+        "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "claude-2026-holiday-reset-offer",
+      "provider": "claude",
+      "type": "reset_offer",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-12-21T19:00:00Z",
+      "end": "2026-12-25T07:59:00Z",
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Claude 一次性手動重置截止",
+        "en": "Claude one-time manual reset deadline",
+        "ja": "Claude 1 回限りの手動リセット期限",
+        "ko": "Claude 1회 수동 리셋 마감"
+      },
+      "note": {
+        "zh-TW": "需自行在 Settings > Usage 使用，不是全站自動重置。開始時間以促銷開始推定。",
+        "en": "Must be used manually in Settings > Usage; not an automatic global reset. Start time assumed to be the promotion start.",
+        "ja": "Settings > Usage で各自が実行する必要があり、全体の自動リセットではありません。開始時刻はキャンペーン開始と推定。",
+        "ko": "Settings > Usage에서 직접 사용해야 하며 전체 자동 리셋이 아닙니다. 시작 시각은 프로모션 시작으로 추정."
+      },
+      "source_urls": [
+        "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-12-24-reset",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-24T22:51:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity 聖誕額度重置（每週刷新時間不變）",
+        "en": "Antigravity holiday quota reset (weekly refresh time unchanged)",
+        "ja": "Antigravity クリスマス枠リセット（週次更新時刻は変わらず）",
+        "ko": "Antigravity 크리스마스 한도 리셋(주간 갱신 시각 유지)"
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2136233307503525904",
+        "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-25-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-25T22:49:48Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 聖誕重置（大致完成傳播）",
+        "en": "Codex Christmas reset (mostly propagated)",
+        "ja": "Codex クリスマスリセット（ほぼ反映済み）",
+        "ko": "Codex 크리스마스 리셋(대부분 반영)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2136595292728484104",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-26-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-27T01:21:52Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 第二次假期重置（曾卡住後完成）",
+        "en": "Codex second holiday reset (was stuck, then completed)",
+        "ja": "Codex 2 回目の年末リセット（一時停止後に完了）",
+        "ko": "Codex 두 번째 연휴 리셋(지연 후 완료)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2136995950824673692",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-27-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-28T00:04:56Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 第三次假期重置（約 10 到 15 分鐘傳播）",
+        "en": "Codex third holiday reset (10 to 15 minutes to propagate)",
+        "ja": "Codex 3 回目の年末リセット（反映まで 10〜15 分）",
+        "ko": "Codex 세 번째 연휴 리셋(반영까지 10~15분)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2137338978378641753",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "gemini-2026-12-28-reset",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-28T21:11:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 再次全員重置",
+        "en": "Antigravity Gemini quota reset again for all users",
+        "ja": "Antigravity の Gemini 枠を再び全ユーザーでリセット",
+        "ko": "Antigravity Gemini 한도 다시 전체 리셋"
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2137657618319728735",
+        "https://antigravity-resets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-28-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-29T00:00:00Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 重置（官方預告 PT 16:00 前）",
+        "en": "Codex reset (announced for 4pm PST)",
+        "ja": "Codex リセット（PT 16:00 までと公式予告）",
+        "ko": "Codex 리셋(PT 16:00 전 공식 예고)"
+      },
+      "note": {
+        "zh-TW": "官方預告在 PT 12/28 16:00 前重置；一個追蹤站記錄為全員重置，確切完成時間未公布，尚未交叉確認。",
+        "en": "Announced for 4pm PST on Dec 28; one tracker logged it as a full reset. Exact completion time not published; not cross-checked.",
+        "ja": "PT 12/28 16:00 までのリセットが公式に予告され、1 つのトラッカーが全体リセットとして記録。完了時刻は未公表で、未クロスチェック。",
+        "ko": "PT 12/28 16:00 전 리셋이 공식 예고되었고 추적 사이트 한 곳이 전체 리셋으로 기록. 정확한 완료 시각은 미공개이며 교차 확인 전."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2137685978311720999",
+        "https://gpt-resets.com/resets/2026-12-28",
+        "https://retroaitracker.com/codex/resets/2026-12"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-12-29-announce",
+      "provider": "codex",
+      "type": "announcement",
+      "status": "announced",
+      "scope": "global",
+      "start": "2026-12-29T00:58:05Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 預告「明天」（12/30）再重置",
+        "en": "Codex says another reset is coming \"tomorrow\" (Dec 30 Taiwan time)",
+        "ja": "Codex が「明日」（台湾時間 12/30）の再リセットを予告",
+        "ko": "Codex, '내일'(대만 시간 12/30) 재리셋 예고"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2137714741552595054",
+        "https://retroaitracker.com/codex/resets/2026-12"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-12-30-predicted",
+      "provider": "codex",
+      "type": "reset",
+      "status": "predicted",
+      "scope": "global",
+      "start": "2026-12-30T00:00:00Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 預測重置（依 12/27、12/28 都在 PT 16:00 推估）",
+        "en": "Codex predicted reset (12/27 and 12/28 both landed around 4pm PST)",
+        "ja": "Codex リセット予測（12/27・12/28 とも PT 16:00 前後のため）",
+        "ko": "Codex 리셋 예측(12/27·12/28 모두 PT 16:00 전후)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2137714741552595054"
+      ],
+      "confidence": "low"
+    }
+  ]
+}
