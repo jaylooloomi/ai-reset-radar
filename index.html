@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 額度重置雷達 · Codex / Claude / Gemini usage limit reset tracker</title>
+  <meta name="description" content="用台灣時間追蹤 Codex、Claude、Antigravity Gemini 的用量額度重置與雙倍用量期間。Weekly calendar of Codex, Claude and Gemini (Antigravity) usage limit resets and double usage promos. Codex・Claude・Gemini の利用上限リセット。Codex·Claude·Gemini 사용량 리셋 추적.">
+  <meta name="keywords" content="Codex reset, Claude usage limit reset, Antigravity Gemini quota reset, usage limit reset tracker, 額度重置, 用量重置, 雙倍用量, 利用上限 リセット, 사용량 리셋">
+  <meta property="og:title" content="AI Reset Radar · Codex / Claude / Gemini">
+  <meta property="og:description" content="Weekly calendar of provider-wide usage limit resets, shown in Taiwan time.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="" width="40" height="40">
+      <div class="brand-text">
+        <h1 class="one-line" data-i18n="title">AI 額度重置雷達</h1>
+        <p class="sub one-line" data-i18n="subtitle">Codex · Claude · Gemini（Antigravity）全站重置，台灣時間</p>
+      </div>
+    </div>
+    <nav class="controls">
+      <div class="weeknav">
+        <button id="prev" class="icon" type="button" data-i18n-aria="prevWeek" aria-label="上一週">‹</button>
+        <button id="today" class="pill one-line" type="button" data-i18n="today">本週</button>
+        <button id="next" class="icon" type="button" data-i18n-aria="nextWeek" aria-label="下一週">›</button>
+      </div>
+      <div class="langs" role="group" aria-label="Language">
+        <button type="button" data-lang="zh-TW" lang="zh-Hant-TW">中</button>
+        <button type="button" data-lang="en" lang="en">EN</button>
+        <button type="button" data-lang="ja" lang="ja">日</button>
+        <button type="button" data-lang="ko" lang="ko">한</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="weekbar">
+      <h2 id="range" class="one-line"></h2>
+      <ul class="legend" id="legend"></ul>
+    </div>
+
+    <section id="calendar" class="calendar" aria-live="polite"></section>
+
+    <section class="list">
+      <h3 class="one-line" data-i18n="thisWeek">本週事件</h3>
+      <ol id="events"></ol>
+      <p id="empty" class="muted one-line" hidden data-i18n="empty">這週沒有紀錄的事件。</p>
+    </section>
+
+    <footer class="about">
+      <p data-i18n="disclaimer">只收錄供應商公開宣布的全站事件。你自己帳號的 5 小時或每週滾動視窗不會顯示在這裡，請以各產品內的用量頁為準。本站與 OpenAI、Anthropic、Google 無關。</p>
+      <p class="muted"><span data-i18n="updated">資料更新</span>：<time id="updated"></time> · <a href="data/latest.json">latest.json</a> · <a href="data/index.json">index.json</a></p>
+    </footer>
+  </main>
+
+  <noscript><p class="muted">This page needs JavaScript to draw the calendar. The data is in data/latest.json and raw-data/.</p></noscript>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

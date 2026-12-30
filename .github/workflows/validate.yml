@@ -1,0 +1,26 @@
+name: Validate data
+
+# Runs on pull requests so a bad snapshot is caught before it reaches main.
+on:
+  pull_request:
+    paths:
+      - "raw-data/**"
+      - "data/resets.schema.json"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install jsonschema
+        run: python -m pip install "jsonschema[format]==4.23.0"
+      - name: Validate every snapshot
+        run: python scripts/build_latest.py --check-all --out "$RUNNER_TEMP/out"

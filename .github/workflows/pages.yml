@@ -1,0 +1,66 @@
+name: Build and deploy Pages
+
+# A new file in raw-data/ on main is all a writer has to push.
+# This workflow validates it, builds data/latest.json and data/index.json,
+# and deploys the site. Nothing is committed back to the repo.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "raw-data/**"
+      - "index.html"
+      - "assets/**"
+      - "data/resets.schema.json"
+      - "scripts/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install jsonschema
+        run: python -m pip install "jsonschema[format]==4.23.0"
+      - name: Validate newest snapshot and build latest.json
+        run: python scripts/build_latest.py
+      - name: Collect site files
+        run: |
+          mkdir -p "$RUNNER_TEMP/site"
+          cp -r index.html assets data raw-data .nojekyll "$RUNNER_TEMP/site/"
+      - name: Install Chromium and CJK fonts for the screenshot
+        continue-on-error: true
+        run: |
+          python -m pip install "playwright==1.49.1"
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+      - name: Screenshot the weekly calendar (calendar.png)
+        # A failed screenshot should not stop new data from going live.
+        continue-on-error: true
+        run: python scripts/screenshot.py "$RUNNER_TEMP/site" --lang zh-TW --width 1280
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

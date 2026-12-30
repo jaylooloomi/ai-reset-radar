@@ -1,0 +1,202 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/jaylooloomi/ai-reset-radar/data/resets.schema.json",
+  "title": "ai-reset-radar events",
+  "description": "Public, provider-wide usage limit events for Codex, Claude and Gemini (Antigravity). Times are ISO 8601 with an offset; the page shows them in display_timezone.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "updated_at",
+    "display_timezone",
+    "providers",
+    "events"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "display_timezone": {
+      "type": "string",
+      "description": "IANA time zone used by the page, e.g. Asia/Taipei"
+    },
+    "providers": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "name",
+          "vendor",
+          "color"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "vendor": {
+            "type": "string",
+            "minLength": 1
+          },
+          "color": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          }
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    },
+    "removed": {
+      "type": "array",
+      "description": "Event ids from the previous snapshot that this snapshot drops on purpose.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      }
+    },
+    "snapshot": {
+      "type": "string",
+      "description": "Added by scripts/build_latest.py to data/latest.json only."
+    }
+  },
+  "$defs": {
+    "localized": {
+      "type": "object",
+      "required": [
+        "zh-TW",
+        "en",
+        "ja",
+        "ko"
+      ],
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "propertyNames": {
+        "enum": [
+          "zh-TW",
+          "zh-CN",
+          "en",
+          "ja",
+          "ko"
+        ]
+      }
+    },
+    "event": {
+      "type": "object",
+      "required": [
+        "id",
+        "provider",
+        "type",
+        "status",
+        "scope",
+        "start",
+        "end",
+        "timezone",
+        "title",
+        "source_urls",
+        "confidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{2,80}$"
+        },
+        "provider": {
+          "type": "string",
+          "description": "Key of the providers object"
+        },
+        "type": {
+          "enum": [
+            "reset",
+            "double_usage",
+            "reset_offer",
+            "announcement"
+          ],
+          "description": "reset: quota refilled at a point in time. double_usage: a period with raised limits (start and end required). reset_offer: a reset each user must trigger themselves before end. announcement: news that is not a reset."
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "announced",
+            "predicted"
+          ],
+          "description": "confirmed: the provider said it happened. announced: the provider said it will happen. predicted: our own guess."
+        },
+        "scope": {
+          "enum": [
+            "global",
+            "per_account",
+            "opt_in"
+          ],
+          "description": "global: everyone on the listed plans. per_account: depends on each account's own window. opt_in: each user has to act."
+        },
+        "start": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "end": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "timezone": {
+          "type": "string",
+          "description": "IANA zone the source used, for reference only"
+        },
+        "title": {
+          "$ref": "#/$defs/localized"
+        },
+        "note": {
+          "$ref": "#/$defs/localized"
+        },
+        "source_urls": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low"
+          ]
+        }
+      }
+    }
+  }
+}
