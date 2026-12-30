@@ -1,12 +1,15 @@
 name: Validate data
 
-# Runs on pull requests so a bad snapshot is caught before it reaches main.
+# Runs on pull requests so a bad snapshot or a layout regression is caught before it reaches main.
 on:
   pull_request:
     paths:
       - "raw-data/**"
       - "data/resets.schema.json"
       - "scripts/**"
+      - "index.html"
+      - "assets/**"
+      - ".github/workflows/validate.yml"
   workflow_dispatch:
 
 permissions:
@@ -23,4 +26,11 @@ jobs:
       - name: Install jsonschema
         run: python -m pip install "jsonschema[format]==4.23.0"
       - name: Validate every snapshot
-        run: python scripts/build_latest.py --check-all --out "$RUNNER_TEMP/out"
+        run: python scripts/build_latest.py --check-all
+      - name: Install Chromium and CJK fonts
+        run: |
+          python -m pip install "playwright==1.49.1"
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+      - name: Layout check (no movement between languages, no cut text)
+        run: python scripts/check_layout.py .

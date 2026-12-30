@@ -254,11 +254,72 @@
     return p ? p.name.replace(/ \(.*\)$/, "") : key;
   }
 
+  /* ---------- fixed sizes from the longest language ----------
+     Every box that holds translated text gets a fixed width or height:
+     the largest that any of the four languages needs. Text is never cut,
+     and nothing moves when the language changes. */
+
+  const FIT = [];
+  const L = (fn) => LANGS.map((l) => fn(I18N[l], l));
+
+  function reserve(node, axis, texts, group) {
+    FIT.push({ node, axis, texts: texts.map((x) => (x == null ? "" : String(x))), group });
+    return node;
+  }
+
+  function measure(f) {
+    const m = f.node.cloneNode(false);
+    m.removeAttribute("id");
+    m.removeAttribute("hidden");
+    m.style.position = "absolute";
+    m.style.visibility = "hidden";
+    m.style.left = "-10000px";
+    m.style.top = "0";
+    m.style.height = "auto";
+    m.style.minHeight = "0";
+    if (f.axis === "w") {
+      m.style.width = "auto";
+      m.style.whiteSpace = "nowrap";
+    } else {
+      const w = f.node.getBoundingClientRect().width || f.node.parentNode.getBoundingClientRect().width;
+      m.style.width = `${w}px`;
+    }
+    f.node.parentNode.append(m);
+    let max = 0;
+    for (const text of f.texts) {
+      m.textContent = text;
+      const r = m.getBoundingClientRect();
+      max = Math.max(max, f.axis === "w" ? r.width : r.height);
+    }
+    m.remove();
+    return Math.ceil(max);
+  }
+
+  function fitAll() {
+    for (const axis of ["w", "h"]) {
+      const live = FIT.filter((f) => f.axis === axis && f.node.isConnected);
+      live.forEach((f) => (f.node.style[axis === "w" ? "width" : "height"] = ""));
+      const groupMax = new Map();
+      live.forEach((f) => {
+        f.size = measure(f);
+        if (f.group) groupMax.set(f.group, Math.max(groupMax.get(f.group) || 0, f.size));
+      });
+      live.forEach((f) => {
+        const v = f.group ? groupMax.get(f.group) : f.size;
+        f.node.style[axis === "w" ? "width" : "height"] = `${v}px`;
+      });
+    }
+  }
+
   function applyStatic() {
     document.documentElement.lang = HTML_LANG[lang];
     document.querySelectorAll("[data-i18n]").forEach((n) => {
-      const v = t(n.getAttribute("data-i18n"));
-      if (typeof v === "string") n.textContent = v;
+      const key = n.getAttribute("data-i18n");
+      const v = t(key);
+      if (typeof v !== "string") return;
+      n.textContent = v;
+      const axis = n.getAttribute("data-fit");
+      if (axis) reserve(n, axis, L((d) => d[key]));
     });
     document.querySelectorAll("[data-i18n-aria]").forEach((n) => {
       n.setAttribute("aria-label", t(n.getAttribute("data-i18n-aria")));
@@ -271,18 +332,26 @@
   function drawLegend() {
     const ul = $("legend");
     ul.replaceChildren();
-    for (const key of Object.keys(data.providers)) {
+    const add = (mark, textNow, variants) => {
       const li = el("li");
+      li.append(mark, reserve(el("span", "ltext", textNow), "w", variants, "legend"));
+      ul.append(li);
+    };
+    for (const key of Object.keys(data.providers)) {
       const dot = el("span", "dot");
       dot.style.background = providerColor(key);
-      li.append(dot, el("span", "one-line", data.providers[key].name));
-      ul.append(li);
+      const name = data.providers[key].name;
+      add(dot, name, [name]);
     }
-    const bar = el("li");
-    bar.append(el("span", "swatch solid"), el("span", "one-line", t("legendPeriod")));
-    const dash = el("li");
-    dash.append(el("span", "swatch dashed"), el("span", "one-line", t("legendOffer")));
-    ul.append(bar, dash);
+    add(el("span", "swatch solid"), t("legendPeriod"), L((d) => d.legendPeriod));
+    add(el("span", "swatch dashed"), t("legendOffer"), L((d) => d.legendOffer));
+  }
+
+  function chipTag(d, ev) {
+    const parts = [];
+    if (ev.type !== "reset") parts.push(d.types[ev.type]);
+    if (ev.status === "predicted") parts.push(d.status.predicted);
+    return parts.join(" · ");
   }
 
   function chip(ev) {
@@ -290,12 +359,17 @@
     c.style.setProperty("--pc", providerColor(ev.provider));
     c.style.setProperty("--pt", providerText(ev.provider));
     c.title = `${label(ev.title)} · ${t("status")[ev.status]} · ${t("confidenceLabel")} ${t("confidence")[ev.confidence]}`;
-    c.append(el("span", "pname", providerName(ev.provider)));
-    c.append(el("span", "ptime", hhmm(pointTime(ev))));
-    if (ev.type !== "reset") c.append(el("span", "ptag", t("types")[ev.type]));
-    if (ev.status === "predicted") c.append(el("span", "ptag", t("status").predicted));
-    if (ev.confidence === "low") c.append(el("span", "ptag q", "?"));
+    const line = el("div", "cline");
+    line.append(el("span", "pname", providerName(ev.provider)), el("span", "ptime", hhmm(pointTime(ev))));
+    if (ev.confidence === "low") line.append(el("span", "pq", "?"));
+    c.append(line);
+    const tag = chipTag(I18N[lang], ev);
+    if (tag) c.append(reserve(el("div", "ptag", tag), "h", L((d) => chipTag(d, ev))));
     return c;
+  }
+
+  function barText(d, ev) {
+    return `${providerName(ev.provider)} ${ev.type === "reset_offer" ? d.legendOffer : d.types[ev.type]}`;
   }
 
   function drawCalendar() {
@@ -308,14 +382,19 @@
       (ev) => isPeriod(ev) && lastDayKey(ev.end) >= days[0] && dayKey(new Date(ev.start)) <= days[6]
     );
 
-    $("range").textContent = `${shortDate(days[0])} – ${shortDate(days[6])} · ${t("tz")}`;
+    const rangeText = (d) => `${shortDate(days[0])} – ${shortDate(days[6])} · ${d.tz}`;
+    $("range").textContent = rangeText(I18N[lang]);
+    reserve($("range"), "h", L(rangeText));
 
     days.forEach((key, i) => {
       const cell = el("article", "day");
       if (key === todayKey) cell.classList.add("today");
       const head = el("header", "dhead");
-      head.append(el("span", "dname", t("weekdays")[i]), el("span", "ddate", shortDate(key)));
-      if (key === todayKey) head.append(el("span", "dtoday", t("todayTag")));
+      head.append(
+        reserve(el("span", "dname", t("weekdays")[i]), "w", L((d) => d.weekdays[i]), "dname"),
+        el("span", "ddate", shortDate(key))
+      );
+      if (key === todayKey) head.append(reserve(el("span", "dtoday", t("todayTag")), "w", L((d) => d.todayTag)));
       cell.append(head);
 
       const list = el("div", "chips");
@@ -326,12 +405,12 @@
       cell.append(list);
 
       const bars = el("div", "bars");
-      for (const ev of periods) {
+      periods.forEach((ev, lane) => {
         const first = dayKey(new Date(ev.start));
         const last = lastDayKey(ev.end);
         if (key < first || key > last) {
-          bars.append(el("div", "bar spacer"));
-          continue;
+          bars.append(reserve(el("div", "bar spacer"), "h", [""], `lane${lane}`));
+          return;
         }
         const b = el("div", `bar ${ev.type === "reset_offer" ? "dashed" : "solid"}`);
         b.style.setProperty("--pc", providerColor(ev.provider));
@@ -339,11 +418,11 @@
         if (key === first) b.classList.add("first");
         if (key === last) b.classList.add("last");
         const showText = key === first || i === 0;
-        const barName = ev.type === "reset_offer" ? t("legendOffer") : t("types")[ev.type];
-        b.textContent = showText ? `${providerName(ev.provider)} ${barName}` : "";
-        b.title = `${label(ev.title)} · ${shortDate(first)} ${hhmm(new Date(ev.start))} ${t("until")} ${shortDate(dayKey(new Date(ev.end)))} ${hhmm(new Date(ev.end))}`;
+        b.textContent = showText ? barText(I18N[lang], ev) : "";
+        reserve(b, "h", showText ? L((d) => barText(d, ev)) : [""], `lane${lane}`);
+        b.title = `${label(ev.title)} · ${shortDate(first)} ${hhmm(new Date(ev.start))} – ${shortDate(dayKey(new Date(ev.end)))} ${hhmm(new Date(ev.end))}`;
         bars.append(b);
-      }
+      });
       cell.append(bars);
       cal.append(cell);
     });
@@ -361,6 +440,9 @@
       })
       .sort((a, b) => new Date(a.start) - new Date(b.start));
 
+    const allStatus = LANGS.flatMap((l) => Object.values(I18N[l].status));
+    const allConf = LANGS.flatMap((l) => Object.values(I18N[l].confidence).map((v) => `${I18N[l].confidenceLabel} ${v}`));
+
     $("empty").hidden = items.length > 0;
     for (const ev of items) {
       const li = el("li");
@@ -371,13 +453,13 @@
         : `${shortDate(pointKey(ev))} ${hhmm(pointTime(ev))}`;
       const top = el("div", "row");
       top.append(el("strong", null, providerName(ev.provider)), el("span", "when", when));
-      top.append(el("span", `badge s-${ev.status}`, t("status")[ev.status]));
-      top.append(el("span", `badge c-${ev.confidence}`, `${t("confidenceLabel")} ${t("confidence")[ev.confidence]}`));
-      const title = el("div", "etitle", label(ev.title));
-      title.title = label(ev.title);
-      const note = el("div", "enote", ev.note ? label(ev.note) : "");
-      if (ev.note) note.title = label(ev.note);
-      li.append(top, title, note);
+      top.append(reserve(el("span", `badge s-${ev.status}`, t("status")[ev.status]), "w", allStatus, "badge-s"));
+      top.append(
+        reserve(el("span", `badge c-${ev.confidence}`, `${t("confidenceLabel")} ${t("confidence")[ev.confidence]}`), "w", allConf, "badge-c")
+      );
+      const title = reserve(el("div", "etitle", label(ev.title)), "h", L((d, l) => ev.title[l] || ev.title.en));
+      li.append(top, title);
+      if (ev.note) li.append(reserve(el("div", "enote", label(ev.note)), "h", L((d, l) => ev.note[l] || ev.note.en)));
       const src = el("div", "srcs");
       for (const raw of ev.source_urls || []) {
         const u = safeUrl(raw);
@@ -396,9 +478,15 @@
   let loadFailed = false;
 
   function drawAll() {
+    FIT.length = 0;
     applyStatic();
     if (!data) {
-      if (loadFailed) $("calendar").replaceChildren(el("p", "error", t("loadError")));
+      if (loadFailed) {
+        const p = el("p", "error", t("loadError"));
+        $("calendar").replaceChildren(p);
+        reserve(p, "h", L((d) => d.loadError));
+      }
+      fitAll();
       return;
     }
     drawLegend();
@@ -407,7 +495,15 @@
     const up = new Date(data.updated_at);
     $("updated").textContent = `${shortDate(dayKey(up))} ${hhmm(up)} (${t("tz")})`;
     $("updated").dateTime = data.updated_at;
+    fitAll();
   }
+
+  let resizeTimer = 0;
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(fitAll, 120);
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
 
   /* ---------- navigation ---------- */
 
