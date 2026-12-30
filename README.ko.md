@@ -25,6 +25,10 @@
   <a href="LICENSE"><img alt="라이선스 MIT" src="https://img.shields.io/badge/라이선스-MIT-blue"></a>
 </p>
 
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar.png" alt="이번 주 리셋 캘린더" width="900"></a>
+</p>
+
 ---
 
 ## ✨ 페이지 구성

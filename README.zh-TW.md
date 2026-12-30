@@ -26,6 +26,10 @@
   <a href="LICENSE"><img alt="授權 MIT" src="https://img.shields.io/badge/授權-MIT-blue"></a>
 </p>
 
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar.png" alt="本週重置週曆" width="900"></a>
+</p>
+
 ---
 
 ## ✨ 頁面內容
