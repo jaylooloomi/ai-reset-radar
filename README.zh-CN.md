@@ -26,7 +26,11 @@
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar.png" alt="本周重置周历" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-week.png" alt="本周重置周历" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-month.png" alt="本月重置月历" width="900"></a>
 </p>
 
 ---
@@ -40,7 +44,7 @@
 
 ## 🖼️ 周历截图
 
-每次发布都会生成本周周历的 PNG：`https://jaylooloomi.github.io/ai-reset-radar/calendar.png`
+每次发布都会生成本周周历和本月月历的 PNG：`calendar-week.png` / `calendar-month.png`（`calendar.png` 仍是周历）
 
 ## 🎯 范围
 

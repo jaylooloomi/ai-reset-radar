@@ -26,6 +26,7 @@ SELECTORS = [
     "[data-lang]", "#range", "#legend", "#legend li", ".ltext", ".day", ".dhead", ".dname", ".ddate", ".dtoday",
     ".chip", ".chip .pname", ".chip .ptime", ".chip .ptag", ".bar", ".list h3", "#events li",
     "#events .row", "#events .when", "#events .badge", "#events .etitle", "#events .enote", "#events .srcs",
+    "[data-view]", ".wkhead", ".dnum", "#listTitle",
 ]
 
 # Any element that clips its content and has more content than room is cut text.
@@ -70,34 +71,47 @@ def main() -> int:
     httpd, port = serve(Path(args.site).resolve())
     problems: list[str] = []
     summary = {}
+    by_view: dict = {}
     try:
         with sync_playwright() as p:
             browser = p.chromium.launch()
+            for view in ["week", "month"]:
+              for width in WIDTHS:
+                  boxes = {}
+                  for lang in LANGS:
+                      page = browser.new_page(viewport={"width": width, "height": 900}, locale=lang, timezone_id="Asia/Taipei")
+                      page.goto(f"http://127.0.0.1:{port}/index.html?lang={lang}&view={view}{args.hash}", wait_until="networkidle")
+                      page.wait_for_function("document.querySelectorAll('#calendar .day').length >= 7", timeout=15000)
+                      page.evaluate("document.fonts && document.fonts.ready")
+                      page.wait_for_timeout(400)
+                      boxes[lang] = page.evaluate(JS, SELECTORS)
+                      for c in page.evaluate(CUT_JS):
+                          problems.append(f"{view} {width}px {lang} cut text: {c}")
+                      page.close()
+                  by_view[(view, width)] = boxes
+                  base = boxes["zh-TW"]
+                  worst = 0.0
+                  for lang in LANGS[1:]:
+                      for sel, items in base.items():
+                          other = boxes[lang].get(sel, [])
+                          if len(other) != len(items):
+                              problems.append(f"{view} {width}px {lang} {sel}: {len(other)} boxes vs {len(items)} in zh-TW")
+                              continue
+                          for i, (a, b) in enumerate(zip(items, other)):
+                              d = max(abs(x - y) for x, y in zip(a, b))
+                              worst = max(worst, d)
+                              if d > args.tolerance:
+                                  problems.append(f"{view} {width}px {lang} {sel}[{i}]: zh-TW {a} vs {b}")
+                  summary[f"{view} {width}px"] = {"boxes_per_language": sum(len(v) for v in base.values()), "max_diff_px": worst}
+            # Switching week <-> month must not move the header, the controls, the range line or the legend.
+            fixed = ["header.top", "#prev", "#today", "#next", "[data-view]", "[data-lang]", "#range", "#legend"]
             for width in WIDTHS:
-                boxes = {}
                 for lang in LANGS:
-                    page = browser.new_page(viewport={"width": width, "height": 900}, locale=lang, timezone_id="Asia/Taipei")
-                    page.goto(f"http://127.0.0.1:{port}/index.html?lang={lang}{args.hash}", wait_until="networkidle")
-                    page.wait_for_function("document.querySelectorAll('#calendar .day').length === 7", timeout=15000)
-                    page.evaluate("document.fonts && document.fonts.ready")
-                    boxes[lang] = page.evaluate(JS, SELECTORS)
-                    for c in page.evaluate(CUT_JS):
-                        problems.append(f"{width}px {lang} cut text: {c}")
-                    page.close()
-                base = boxes["zh-TW"]
-                worst = 0.0
-                for lang in LANGS[1:]:
-                    for sel, items in base.items():
-                        other = boxes[lang].get(sel, [])
-                        if len(other) != len(items):
-                            problems.append(f"{width}px {lang} {sel}: {len(other)} boxes vs {len(items)} in zh-TW")
-                            continue
-                        for i, (a, b) in enumerate(zip(items, other)):
-                            d = max(abs(x - y) for x, y in zip(a, b))
-                            worst = max(worst, d)
-                            if d > args.tolerance:
-                                problems.append(f"{width}px {lang} {sel}[{i}]: zh-TW {a} vs {b}")
-                summary[f"{width}px"] = {"boxes_per_language": sum(len(v) for v in base.values()), "max_diff_px": worst}
+                    wk, mo = by_view[("week", width)][lang], by_view[("month", width)][lang]
+                    for sel in fixed:
+                        for i, (a, b) in enumerate(zip(wk.get(sel, []), mo.get(sel, []))):
+                            if max(abs(x - y) for x, y in zip(a, b)) > args.tolerance:
+                                problems.append(f"week->month {width}px {lang} {sel}[{i}]: {a} vs {b}")
             browser.close()
     finally:
         httpd.shutdown()

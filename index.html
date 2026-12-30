@@ -24,8 +24,12 @@
     <nav class="controls">
       <div class="weeknav">
         <button id="prev" class="icon" type="button" data-i18n-aria="prevWeek" aria-label="上一週">‹</button>
-        <button id="today" class="pill" type="button" data-i18n="today" data-fit="w">本週</button>
+        <button id="today" class="pill" type="button">本週</button>
         <button id="next" class="icon" type="button" data-i18n-aria="nextWeek" aria-label="下一週">›</button>
+      </div>
+      <div class="views" role="group" aria-label="View">
+        <button type="button" data-view="week">週</button>
+        <button type="button" data-view="month">月</button>
       </div>
       <div class="langs" role="group" aria-label="Language">
         <button type="button" data-lang="zh-TW" lang="zh-Hant-TW">中</button>
@@ -45,7 +49,7 @@
     <section id="calendar" class="calendar" aria-live="polite"></section>
 
     <section class="list">
-      <h3 data-i18n="thisWeek" data-fit="h">本週事件</h3>
+      <h3 id="listTitle">本週事件</h3>
       <ol id="events"></ol>
       <p id="empty" class="muted" hidden data-i18n="empty" data-fit="h">這週沒有紀錄的事件。</p>
     </section>
