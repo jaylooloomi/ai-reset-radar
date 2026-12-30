@@ -34,7 +34,7 @@ CUT_JS = """() => {
   const cut = [];
   for (const n of document.querySelectorAll("header *, main *")) {
     if (n.closest("footer")) continue;
-    if (n.matches(".chips, .day, .bars")) continue;
+    if (n.matches(".day, .bars")) continue;
     const cs = getComputedStyle(n);
     const clips = cs.overflowX !== "visible" || cs.overflowY !== "visible" || cs.textOverflow === "ellipsis";
     if (!clips || !n.textContent.trim()) continue;
