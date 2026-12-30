@@ -614,7 +614,9 @@
   function go(key) {
     cursorKey = key;
     const params = new URLSearchParams(location.search);
-    params.delete("view");
+    // Keep the month view in the address, so a reload or a shared link stays on the month.
+    if (view === "month") params.set("view", "month");
+    else params.delete("view");
     const q = params.toString() ? `?${params}` : "";
     const hash = isCurrent(key) ? "" : view === "week" ? `#${mondayOf(key)}` : `#${key.slice(0, 7)}`;
     history.replaceState(null, "", location.pathname + q + hash);
