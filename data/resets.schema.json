@@ -177,7 +177,7 @@
             "reset_offer",
             "announcement"
           ],
-          "description": "reset: quota refilled at a point in time. double_usage: a period with raised limits (start and end required). reset_offer: a reset each user must trigger themselves before end. announcement: news that is not a reset."
+          "description": "reset: quota refilled at a point in time; with scope opt_in it is a banked reset granted at that time that each user applies later. double_usage: a period with raised limits (start and end required). reset_offer: a reset each user must trigger themselves before end. announcement: news that is not a reset."
         },
         "status": {
           "enum": [
