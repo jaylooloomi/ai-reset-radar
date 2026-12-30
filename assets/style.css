@@ -71,6 +71,7 @@ a { color: inherit; }
 .controls button:hover { border-color: var(--muted); }
 .controls button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .controls .icon { width: 34px; }
+.controls .pill { padding: 0 14px; }
 .langs button { width: 2.5rem; }
 .langs button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
 
