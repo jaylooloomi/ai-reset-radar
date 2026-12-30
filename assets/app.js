@@ -17,6 +17,8 @@
       viewWeek: "週",
       viewMonth: "月",
       thisMonth: "本月事件",
+      banked: "存檔重置，要自己使用",
+      rulesTitle: "固定規則",
       prevWeek: "上一週",
       nextWeek: "下一週",
       thisWeek: "本週事件",
@@ -44,6 +46,8 @@
       viewWeek: "Week",
       viewMonth: "Month",
       thisMonth: "Events this month",
+      banked: "Banked, use it yourself",
+      rulesTitle: "Standing rules",
       prevWeek: "Previous week",
       nextWeek: "Next week",
       thisWeek: "Events this week",
@@ -71,6 +75,8 @@
       viewWeek: "週",
       viewMonth: "月",
       thisMonth: "今月のイベント",
+      banked: "バンク、自分で使用",
+      rulesTitle: "固定ルール",
       prevWeek: "前の週",
       nextWeek: "次の週",
       thisWeek: "今週のイベント",
@@ -98,6 +104,8 @@
       viewWeek: "주",
       viewMonth: "월",
       thisMonth: "이번 달 이벤트",
+      banked: "적립, 직접 사용",
+      rulesTitle: "고정 규칙",
       prevWeek: "이전 주",
       nextWeek: "다음 주",
       thisWeek: "이번 주 이벤트",
@@ -386,12 +394,14 @@
   function chipTag(d, ev) {
     const parts = [];
     if (ev.type !== "reset") parts.push(d.types[ev.type]);
+    // A banked reset is granted at this time but each user applies it later, so it is not a refill.
+    else if (ev.scope === "opt_in") parts.push(d.banked);
     if (ev.status === "predicted") parts.push(d.status.predicted);
     return parts.join(" · ");
   }
 
   function chip(ev) {
-    const c = el("div", `chip type-${ev.type} status-${ev.status} conf-${ev.confidence}`);
+    const c = el("div", `chip type-${ev.type} status-${ev.status} conf-${ev.confidence} scope-${ev.scope}`);
     c.style.setProperty("--pc", providerColor(ev.provider));
     c.style.setProperty("--pt", providerText(ev.provider));
     c.title = `${label(ev.title)} · ${t("status")[ev.status]} · ${t("confidenceLabel")} ${t("confidence")[ev.confidence]}`;
@@ -562,6 +572,36 @@
     }
   }
 
+  function sourceLinks(urls) {
+    const src = el("div", "srcs");
+    for (const raw of urls || []) {
+      const u = safeUrl(raw);
+      if (!u) continue;
+      const a = el("a", null, u.hostname.replace(/^www\./, ""));
+      a.href = u.href;
+      a.rel = "noopener noreferrer nofollow";
+      a.target = "_blank";
+      src.append(a);
+    }
+    return src;
+  }
+
+  function drawRules() {
+    const ul = $("rules");
+    ul.replaceChildren();
+    const rules = data.rules || [];
+    $("rulesSec").hidden = rules.length === 0;
+    for (const r of rules) {
+      const li = el("li");
+      li.style.setProperty("--pc", providerColor(r.provider));
+      const head = el("div", "row");
+      head.append(el("strong", null, providerName(r.provider)), el("span", "when", r.plans));
+      const text = reserve(el("div", "rtext", label(r.text)), "h", L((d, l) => r.text[l] || r.text.en));
+      li.append(head, text, sourceLinks(r.source_urls));
+      ul.append(li);
+    }
+  }
+
   let loadFailed = false;
 
   function drawAll() {
@@ -579,6 +619,7 @@
     drawLegend();
     drawCalendar();
     drawList();
+    drawRules();
     const up = new Date(data.updated_at);
     $("updated").textContent = `${shortDate(dayKey(up))} ${hhmm(up)} (${t("tz")})`;
     $("updated").dateTime = data.updated_at;

@@ -153,7 +153,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
 .chip .pq { font-weight: 700; }
 .chip .ptag { font-size: 0.7rem; opacity: 0.9; overflow: hidden; }
 /* Announced or predicted: dashed frame in the provider color, no fill. */
-.chip.status-predicted, .chip.status-announced { background: transparent; border: 1px dashed var(--pc); color: var(--pc); }
+.chip.status-predicted, .chip.status-announced, .chip.scope-opt_in { background: transparent; border: 1px dashed var(--pc); color: var(--pc); }
 .chip.type-announcement { opacity: 0.85; }
 
 .bars { display: flex; flex-direction: column; gap: 3px; margin: 6px -8px 0; flex: none; }
@@ -190,8 +190,11 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
 /* ---------- event list ---------- */
 
 .list h3 { margin: 28px 0 8px; font-size: 1rem; overflow: hidden; }
+.list ul.rules { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr)); }
+.list ul.rules li { align-content: start; }
+.rtext { overflow: hidden; font-size: 0.9rem; }
 .list ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.list li {
+.list li, .list ul.rules li {
   display: grid;
   row-gap: 4px;
   background: var(--card);

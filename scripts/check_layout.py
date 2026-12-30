@@ -26,7 +26,7 @@ SELECTORS = [
     "[data-lang]", "#range", "#legend", "#legend li", ".ltext", ".day", ".dhead", ".dname", ".ddate", ".dtoday",
     ".chip", ".chip .pname", ".chip .ptime", ".chip .ptag", ".bar", ".list h3", "#events li",
     "#events .row", "#events .when", "#events .badge", "#events .etitle", "#events .enote", "#events .srcs",
-    "[data-view]", ".wkhead", ".dnum", "#listTitle",
+    "[data-view]", ".wkhead", ".dnum", "#listTitle", "#rules li", ".rtext",
 ]
 
 # Any element that clips its content and has more content than room is cut text.

@@ -67,6 +67,14 @@ def rule_errors(data: dict) -> list[str]:
     if not check_zone(data.get("display_timezone", "")):
         errors.append("display_timezone: unknown IANA zone")
 
+    for i, r in enumerate(data.get("rules", [])):
+        if r.get("provider") not in providers:
+            errors.append(f"rules[{i}]: provider '{r.get('provider')}' not in providers")
+        for url in r.get("source_urls", []):
+            parsed = urlparse(url)
+            if parsed.scheme != "https" or not parsed.netloc:
+                errors.append(f"rules[{i}]: source url must be https: {url}")
+
     seen: set[str] = set()
     previous_start = None
     for i, ev in enumerate(events):
