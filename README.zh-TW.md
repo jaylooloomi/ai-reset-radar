@@ -27,14 +27,18 @@
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar.png" alt="本週重置週曆" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-week.png" alt="本週重置週曆" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-month.png" alt="本月重置月曆" width="900"></a>
 </p>
 
 ---
 
 ## ✨ 頁面內容
 
-- 📅 **週一到週日的週曆**，每天列出有顏色的小標籤，例如 `Codex 08:04`、`Gemini 05:11`。
+- 📅 **週曆與月曆（週一到週日），可切換**，每天列出有顏色的小標籤，例如 `Codex 08:04`、`Gemini 05:11`。
 - 🟧 **雙倍用量底條**：像 Claude 假期雙倍用量這種期間，會畫成橫跨多天的底條。
 - 🔲 **今天會框起來**，一眼看出這週已經發生什麼。
 - 🔗 **每筆事件都附公開來源**（官方說明頁，或供應商員工的公開貼文）。
@@ -42,9 +46,9 @@
 
 ## 🖼️ 週曆截圖
 
-每次發布都會順便存一張本週週曆的 PNG（繁中、寬 1280px），網址固定，方便每天回報使用：
+每次發布都會存兩張 PNG（繁中、寬 1280px）：本週週曆和本月月曆，網址固定，方便每天回報使用：
 
-`https://jaylooloomi.github.io/ai-reset-radar/calendar.png`
+`https://jaylooloomi.github.io/ai-reset-radar/calendar-week.png`、`https://jaylooloomi.github.io/ai-reset-radar/calendar-month.png`（舊網址 `calendar.png` 仍是週曆）
 
 截圖由 Pages workflow 執行 `scripts/screenshot.py`，用 Playwright（headless Chromium）產生。
 

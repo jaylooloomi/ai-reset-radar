@@ -46,10 +46,14 @@ jobs:
           python -m pip install "playwright==1.49.1"
           python -m playwright install --with-deps chromium
           sudo apt-get install -y --no-install-recommends fonts-noto-cjk
-      - name: Screenshot the weekly calendar (calendar.png)
+      - name: Screenshot the week and month calendars
         # A failed screenshot should not stop new data from going live.
         continue-on-error: true
-        run: python scripts/screenshot.py "$RUNNER_TEMP/site" --lang zh-TW --width 1280
+        run: |
+          python scripts/screenshot.py "$RUNNER_TEMP/site" --lang zh-TW --width 1280 --view week --out "$RUNNER_TEMP/site/calendar-week.png"
+          python scripts/screenshot.py "$RUNNER_TEMP/site" --lang zh-TW --width 1280 --view month --out "$RUNNER_TEMP/site/calendar-month.png"
+          # Old link kept: calendar.png is the week picture.
+          cp "$RUNNER_TEMP/site/calendar-week.png" "$RUNNER_TEMP/site/calendar.png"
       - name: Check that switching language moves nothing
         id: layout
         continue-on-error: true

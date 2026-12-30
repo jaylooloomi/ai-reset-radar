@@ -53,7 +53,7 @@ a { color: inherit; }
 .sub { margin: 0; color: var(--muted); font-size: 0.9rem; overflow: hidden; }
 
 .controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.weeknav, .langs { display: flex; gap: 4px; }
+.weeknav, .views, .langs { display: flex; gap: 4px; }
 
 .controls button {
   font: inherit;
@@ -73,6 +73,8 @@ a { color: inherit; }
 .controls .icon { width: 34px; }
 .controls .pill { padding: 0 14px; }
 .langs button { width: 2.5rem; }
+.views button { padding: 0 12px; }
+.views button[aria-pressed="true"],
 .langs button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
 
 /* ---------- week bar ---------- */
@@ -170,6 +172,20 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
 .bar.first { margin-left: 8px; border-top-left-radius: 9px; border-bottom-left-radius: 9px; }
 .bar.last { margin-right: 8px; border-top-right-radius: 9px; border-bottom-right-radius: 9px; }
 
+/* ---------- month view ---------- */
+
+.calendar.month { --day-h: 128px; gap: 6px; }
+.wkhead { text-align: center; font-size: 0.85rem; font-weight: 600; color: var(--muted); overflow: hidden; }
+.calendar.month .day { padding: 6px 6px 4px; }
+.calendar.month .day.out { opacity: 0.4; }
+.calendar.month .dnum { font-weight: 600; font-variant-numeric: tabular-nums; }
+.calendar.month .dhead { margin-bottom: 4px; }
+.calendar.month .chip { font-size: 0.75rem; padding: 1px 5px; }
+.calendar.month .chip .ptag { display: none; }
+.calendar.month .bars { margin: 4px -6px 0; }
+.calendar.month .bar.first { margin-left: 6px; }
+.calendar.month .bar.last { margin-right: 6px; }
+
 /* ---------- event list ---------- */
 
 .list h3 { margin: 28px 0 8px; font-size: 1rem; overflow: hidden; }
@@ -210,8 +226,16 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
 
 /* Below 1100px a 7-column week gets too narrow, so days stack. */
 @media (max-width: 1100px) {
-  .calendar { grid-template-columns: minmax(0, 1fr); }
+  .calendar:not(.month) { grid-template-columns: minmax(0, 1fr); }
   :root { --day-h: 160px; }
+  /* The month stays a 7-column grid; events shrink to colored dots and the text sits in the tooltip and the list. */
+  .calendar.month { --day-h: 76px; gap: 4px; }
+  .calendar.month .chips { flex-direction: row; flex-wrap: wrap; gap: 3px; }
+  .calendar.month .chip { width: 9px; height: 9px; padding: 0; border-radius: 50%; font-size: 0; }
+  .calendar.month .chip .cline { display: none; }
+  .calendar.month .bar { font-size: 0; padding: 0; height: 4px !important; }
+  .calendar.month .dtoday { display: none; }
+  .calendar.month .day.today .dnum { text-decoration: underline; }
 }
 @media (max-width: 760px) {
   .top { grid-template-columns: minmax(0, 1fr); }

@@ -5,7 +5,7 @@ Serves the built site folder on a local port, opens it in headless Chromium
 with Playwright at a fixed width, waits until the seven day cells are drawn,
 and saves the header + week bar + calendar as calendar.png.
 
-Usage: python3 scripts/screenshot.py <site-dir> [--out <site-dir>/calendar.png] [--lang zh-TW] [--width 1280]
+Usage: python3 scripts/screenshot.py <site-dir> [--out <site-dir>/calendar.png] [--lang zh-TW] [--width 1280] [--view week|month]
 Needs: pip install playwright && python -m playwright install --with-deps chromium
 """
 from __future__ import annotations
@@ -34,6 +34,7 @@ def main() -> int:
     ap.add_argument("--out", default=None)
     ap.add_argument("--lang", default="zh-TW", choices=["zh-TW", "en", "ja", "ko"])
     ap.add_argument("--width", type=int, default=1280)
+    ap.add_argument("--view", default="week", choices=["week", "month"])
     args = ap.parse_args()
 
     site = Path(args.site).resolve()
@@ -55,9 +56,10 @@ def main() -> int:
                 timezone_id="Asia/Taipei",
                 color_scheme="light",
             )
-            page.goto(f"http://127.0.0.1:{port}/index.html?lang={args.lang}", wait_until="networkidle")
-            page.wait_for_function("document.querySelectorAll('#calendar .day').length === 7", timeout=15000)
+            page.goto(f"http://127.0.0.1:{port}/index.html?lang={args.lang}&view={args.view}", wait_until="networkidle")
+            page.wait_for_function("document.querySelectorAll('#calendar .day').length >= 7", timeout=15000)
             page.evaluate("document.fonts && document.fonts.ready")
+            page.wait_for_timeout(400)
             top = page.locator("header.top").bounding_box()
             cal = page.locator("#calendar").bounding_box()
             if not top or not cal:

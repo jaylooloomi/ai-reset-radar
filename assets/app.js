@@ -13,6 +13,10 @@
       title: "AI 額度重置雷達",
       subtitle: "Codex · Claude · Gemini（Antigravity）全站重置，台灣時間",
       today: "本週",
+      thisMonthBtn: "本月",
+      viewWeek: "週",
+      viewMonth: "月",
+      thisMonth: "本月事件",
       prevWeek: "上一週",
       nextWeek: "下一週",
       thisWeek: "本週事件",
@@ -36,6 +40,10 @@
       title: "AI Reset Radar",
       subtitle: "Provider-wide resets for Codex, Claude and Gemini (Antigravity), in Taiwan time",
       today: "This week",
+      thisMonthBtn: "This month",
+      viewWeek: "Week",
+      viewMonth: "Month",
+      thisMonth: "Events this month",
       prevWeek: "Previous week",
       nextWeek: "Next week",
       thisWeek: "Events this week",
@@ -59,6 +67,10 @@
       title: "AI リセットレーダー",
       subtitle: "Codex・Claude・Gemini（Antigravity）の全体リセットを台湾時間で表示",
       today: "今週",
+      thisMonthBtn: "今月",
+      viewWeek: "週",
+      viewMonth: "月",
+      thisMonth: "今月のイベント",
       prevWeek: "前の週",
       nextWeek: "次の週",
       thisWeek: "今週のイベント",
@@ -82,6 +94,10 @@
       title: "AI 리셋 레이더",
       subtitle: "Codex · Claude · Gemini(Antigravity) 전체 리셋을 대만 시간으로 표시",
       today: "이번 주",
+      thisMonthBtn: "이번 달",
+      viewWeek: "주",
+      viewMonth: "월",
+      thisMonth: "이번 달 이벤트",
       prevWeek: "이전 주",
       nextWeek: "다음 주",
       thisWeek: "이번 주 이벤트",
@@ -105,7 +121,8 @@
 
   let lang = pickLang();
   let data = null;
-  let weekStartKey = null; // "YYYY-MM-DD" of the Monday shown
+  let cursorKey = null; // a "YYYY-MM-DD" inside the week or month shown
+  let view = pickView(); // "week" or "month"
 
   const $ = (id) => document.getElementById(id);
 
@@ -119,6 +136,12 @@
     if (nav.startsWith("ja")) return "ja";
     if (nav.startsWith("ko")) return "ko";
     return "en";
+  }
+
+  function pickView() {
+    const forced = new URLSearchParams(location.search).get("view");
+    if (forced === "week" || forced === "month") return forced;
+    return safeStorage("get", "view") === "month" ? "month" : "week";
   }
 
   function safeStorage(op, key, value) {
@@ -327,6 +350,19 @@
     document.querySelectorAll("[data-lang]").forEach((b) => {
       b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
     });
+    const viewLabels = [...L((d) => d.viewWeek), ...L((d) => d.viewMonth)];
+    document.querySelectorAll("[data-view]").forEach((b) => {
+      const v = b.getAttribute("data-view");
+      b.textContent = v === "month" ? t("viewMonth") : t("viewWeek");
+      b.setAttribute("aria-pressed", String(v === view));
+      reserve(b, "w", viewLabels, "viewbtn");
+    });
+    // The jump-back button says "this week" or "this month"; it keeps one width for both.
+    $("today").textContent = view === "month" ? t("thisMonthBtn") : t("today");
+    reserve($("today"), "w", [...L((d) => d.today), ...L((d) => d.thisMonthBtn)]);
+    const lt = $("listTitle");
+    lt.textContent = view === "month" ? t("thisMonth") : t("thisWeek");
+    reserve(lt, "h", [...L((d) => d.thisWeek), ...L((d) => d.thisMonth)]);
   }
 
   function drawLegend() {
@@ -372,71 +408,122 @@
     return `${providerName(ev.provider)} ${ev.type === "reset_offer" ? d.legendOffer : d.types[ev.type]}`;
   }
 
+  function monthLabel(l, prefix) {
+    const [y, m] = prefix.split("-").map(Number);
+    return new Intl.DateTimeFormat(HTML_LANG[l], { year: "numeric", month: "long", timeZone: "UTC" }).format(
+      new Date(Date.UTC(y, m - 1, 15))
+    );
+  }
+
+  // Rows of seven day keys (Monday first) for the week or month on screen.
+  function shownRows() {
+    if (view === "week") {
+      const start = mondayOf(cursorKey);
+      return [Array.from({ length: 7 }, (_, i) => addDays(start, i))];
+    }
+    const prefix = cursorKey.slice(0, 7);
+    const rows = [];
+    let start = mondayOf(`${prefix}-01`);
+    do {
+      const s0 = start;
+      rows.push(Array.from({ length: 7 }, (_, i) => addDays(s0, i)));
+      start = addDays(start, 7);
+    } while (start.slice(0, 7) === prefix);
+    return rows;
+  }
+
+  // First and last day the event list covers.
+  function shownSpan(rows) {
+    if (view === "week") return [rows[0][0], rows[0][6]];
+    const prefix = cursorKey.slice(0, 7);
+    const all = rows.flat().filter((k) => k.startsWith(prefix));
+    return [all[0], all[all.length - 1]];
+  }
+
   function drawCalendar() {
     const cal = $("calendar");
     cal.replaceChildren();
+    cal.classList.toggle("month", view === "month");
     const todayKey = dayKey(new Date());
-    const days = Array.from({ length: 7 }, (_, i) => addDays(weekStartKey, i));
-    // Periods that touch this week keep one lane each, so a bar stays on the same row across days.
-    const periods = data.events.filter(
-      (ev) => isPeriod(ev) && lastDayKey(ev.end) >= days[0] && dayKey(new Date(ev.start)) <= days[6]
-    );
+    const rows = shownRows();
+    const prefix = cursorKey.slice(0, 7);
 
-    const rangeText = (d) => `${shortDate(days[0])} – ${shortDate(days[6])} · ${d.tz}`;
-    $("range").textContent = rangeText(I18N[lang]);
-    reserve($("range"), "h", L(rangeText));
+    const wk = Array.from({ length: 7 }, (_, i) => addDays(mondayOf(cursorKey), i));
+    const weekText = (d) => `${shortDate(wk[0])} – ${shortDate(wk[6])} · ${d.tz}`;
+    const monthText = (d, l) => `${monthLabel(l, prefix)} · ${d.tz}`;
+    $("range").textContent = view === "week" ? weekText(I18N[lang]) : monthText(I18N[lang], lang);
+    // Room for both views' wording, so switching week <-> month does not move what follows.
+    reserve($("range"), "h", [...L(weekText), ...L(monthText)]);
 
-    days.forEach((key, i) => {
-      const cell = el("article", "day");
-      if (key === todayKey) cell.classList.add("today");
-      const head = el("header", "dhead");
-      head.append(
-        reserve(el("span", "dname", t("weekdays")[i]), "w", L((d) => d.weekdays[i]), "dname"),
-        el("span", "ddate", shortDate(key))
+    if (view === "month") {
+      for (let i = 0; i < 7; i++) {
+        cal.append(reserve(el("div", "wkhead", t("weekdays")[i]), "h", L((d) => d.weekdays[i]), "wkhead"));
+      }
+    }
+
+    rows.forEach((row) => {
+      // Periods that touch this row keep one lane each, so a bar stays on the same line across days.
+      const periods = data.events.filter(
+        (ev) => isPeriod(ev) && lastDayKey(ev.end) >= row[0] && dayKey(new Date(ev.start)) <= row[6]
       );
-      if (key === todayKey) head.append(reserve(el("span", "dtoday", t("todayTag")), "w", L((d) => d.todayTag)));
-      cell.append(head);
-
-      const list = el("div", "chips");
-      data.events
-        .filter((ev) => pointKey(ev) === key && ev.type !== "double_usage")
-        .sort((a, b) => pointTime(a) - pointTime(b))
-        .forEach((ev) => list.append(chip(ev)));
-      cell.append(list);
-
-      const bars = el("div", "bars");
-      periods.forEach((ev, lane) => {
-        const first = dayKey(new Date(ev.start));
-        const last = lastDayKey(ev.end);
-        if (key < first || key > last) {
-          bars.append(reserve(el("div", "bar spacer"), "h", [""], `lane${lane}`));
-          return;
+      row.forEach((key, i) => {
+        const cell = el("article", "day");
+        if (key === todayKey) cell.classList.add("today");
+        if (view === "month" && !key.startsWith(prefix)) cell.classList.add("out");
+        const head = el("header", "dhead");
+        if (view === "week") {
+          head.append(
+            reserve(el("span", "dname", t("weekdays")[i]), "w", L((d) => d.weekdays[i]), "dname"),
+            el("span", "ddate", shortDate(key))
+          );
+        } else {
+          head.append(el("span", "dnum", String(Number(key.slice(8)))));
         }
-        const b = el("div", `bar ${ev.type === "reset_offer" ? "dashed" : "solid"}`);
-        b.style.setProperty("--pc", providerColor(ev.provider));
-        b.style.setProperty("--pt", providerText(ev.provider));
-        if (key === first) b.classList.add("first");
-        if (key === last) b.classList.add("last");
-        const showText = key === first || i === 0;
-        b.textContent = showText ? barText(I18N[lang], ev) : "";
-        reserve(b, "h", showText ? L((d) => barText(d, ev)) : [""], `lane${lane}`);
-        b.title = `${label(ev.title)} · ${shortDate(first)} ${hhmm(new Date(ev.start))} – ${shortDate(dayKey(new Date(ev.end)))} ${hhmm(new Date(ev.end))}`;
-        bars.append(b);
+        if (key === todayKey) head.append(reserve(el("span", "dtoday", t("todayTag")), "w", L((d) => d.todayTag)));
+        cell.append(head);
+
+        const list = el("div", "chips");
+        data.events
+          .filter((ev) => pointKey(ev) === key && ev.type !== "double_usage")
+          .sort((a, b) => pointTime(a) - pointTime(b))
+          .forEach((ev) => list.append(chip(ev)));
+        cell.append(list);
+
+        const bars = el("div", "bars");
+        periods.forEach((ev, lane) => {
+          const group = `lane-${row[0]}-${lane}`;
+          const first = dayKey(new Date(ev.start));
+          const last = lastDayKey(ev.end);
+          if (key < first || key > last) {
+            bars.append(reserve(el("div", "bar spacer"), "h", [""], group));
+            return;
+          }
+          const b = el("div", `bar ${ev.type === "reset_offer" ? "dashed" : "solid"}`);
+          b.style.setProperty("--pc", providerColor(ev.provider));
+          b.style.setProperty("--pt", providerText(ev.provider));
+          if (key === first) b.classList.add("first");
+          if (key === last) b.classList.add("last");
+          const showText = key === first || i === 0;
+          b.textContent = showText ? barText(I18N[lang], ev) : "";
+          reserve(b, "h", showText ? L((d) => barText(d, ev)) : [""], group);
+          b.title = `${label(ev.title)} · ${shortDate(first)} ${hhmm(new Date(ev.start))} – ${shortDate(dayKey(new Date(ev.end)))} ${hhmm(new Date(ev.end))}`;
+          bars.append(b);
+        });
+        cell.append(bars);
+        cal.append(cell);
       });
-      cell.append(bars);
-      cal.append(cell);
     });
   }
 
   function drawList() {
     const ol = $("events");
     ol.replaceChildren();
-    const end = addDays(weekStartKey, 6);
+    const [spanStart, spanEnd] = shownSpan(shownRows());
     const items = data.events
       .filter((ev) => {
         const first = isPeriod(ev) ? dayKey(new Date(ev.start)) : pointKey(ev);
         const last = isPeriod(ev) ? lastDayKey(ev.end) : first;
-        return last >= weekStartKey && first <= end;
+        return last >= spanStart && first <= spanEnd;
       })
       .sort((a, b) => new Date(a.start) - new Date(b.start));
 
@@ -507,21 +594,45 @@
 
   /* ---------- navigation ---------- */
 
-  function weekFromHash() {
-    const m = /^#(\d{4}-\d{2}-\d{2})$/.exec(location.hash);
-    return m ? mondayOf(m[1]) : mondayOf(dayKey(new Date()));
+  function cursorFromHash() {
+    const m = /^#(\d{4}-\d{2}(?:-\d{2})?)$/.exec(location.hash);
+    if (!m) return dayKey(new Date());
+    return m[1].length === 7 ? `${m[1]}-01` : m[1];
+  }
+
+  function addMonths(key, n) {
+    const [y, m] = key.split("-").map(Number);
+    const d = new Date(Date.UTC(y, m - 1 + n, 1, 12));
+    return d.toISOString().slice(0, 10);
+  }
+
+  function isCurrent(key) {
+    const now = dayKey(new Date());
+    return view === "week" ? mondayOf(key) === mondayOf(now) : key.slice(0, 7) === now.slice(0, 7);
   }
 
   function go(key) {
-    weekStartKey = key;
-    const current = mondayOf(dayKey(new Date()));
-    history.replaceState(null, "", key === current ? location.pathname + location.search : `#${key}`);
+    cursorKey = key;
+    const params = new URLSearchParams(location.search);
+    params.delete("view");
+    const q = params.toString() ? `?${params}` : "";
+    const hash = isCurrent(key) ? "" : view === "week" ? `#${mondayOf(key)}` : `#${key.slice(0, 7)}`;
+    history.replaceState(null, "", location.pathname + q + hash);
     drawAll();
   }
 
-  $("prev").addEventListener("click", () => go(addDays(weekStartKey, -7)));
-  $("next").addEventListener("click", () => go(addDays(weekStartKey, 7)));
-  $("today").addEventListener("click", () => go(mondayOf(dayKey(new Date()))));
+  $("prev").addEventListener("click", () => go(view === "week" ? addDays(cursorKey, -7) : addMonths(cursorKey, -1)));
+  $("next").addEventListener("click", () => go(view === "week" ? addDays(cursorKey, 7) : addMonths(cursorKey, 1)));
+  $("today").addEventListener("click", () => go(dayKey(new Date())));
+  document.querySelectorAll("[data-view]").forEach((b) => {
+    b.addEventListener("click", () => {
+      const next = b.getAttribute("data-view");
+      if (next === view) return;
+      view = next;
+      safeStorage("set", "view", view);
+      go(cursorKey);
+    });
+  });
   document.querySelectorAll("[data-lang]").forEach((b) => {
     b.addEventListener("click", () => {
       const next = b.getAttribute("data-lang");
@@ -536,7 +647,7 @@
     try {
       data = await load();
       loadFailed = false;
-      if (!weekStartKey) weekStartKey = weekFromHash();
+      if (!cursorKey) cursorKey = cursorFromHash();
       drawAll();
     } catch (err) {
       if (!data) {

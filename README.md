@@ -27,14 +27,18 @@
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar.png" alt="This week's reset calendar" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-week.png" alt="This week's reset calendar" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-month.png" alt="This month's reset calendar" width="900"></a>
 </p>
 
 ---
 
 ## ✨ What it shows
 
-- 📅 **Monday to Sunday calendar.** Each day lists small colored tags such as `Codex 08:04`, `Gemini 05:11`.
+- 📅 **Week and month views, Monday to Sunday.** Each day lists small colored tags such as `Codex 08:04`, `Gemini 05:11`.
 - 🟧 **Double usage bars.** A promo period, like Claude's holiday 2x usage, is drawn as a bar under the days it covers.
 - 🔲 **Today is framed**, so you can see at a glance what already happened this week.
 - 🔗 **Every event links to its public source** (an official help page or the provider staff's public post).
@@ -42,9 +46,9 @@
 
 ## 🖼️ Calendar picture
 
-Every deploy also saves a PNG of this week's calendar (Traditional Chinese, 1280px wide) at a fixed address, handy for daily reports:
+Every deploy also saves two PNGs (Traditional Chinese, 1280px wide), this week's calendar and this month's, at fixed addresses, handy for daily reports:
 
-`https://jaylooloomi.github.io/ai-reset-radar/calendar.png`
+`https://jaylooloomi.github.io/ai-reset-radar/calendar-week.png` and `https://jaylooloomi.github.io/ai-reset-radar/calendar-month.png` (`calendar.png` stays as the week picture)
 
 It is taken by `scripts/screenshot.py` with Playwright (headless Chromium) during the Pages workflow.
 

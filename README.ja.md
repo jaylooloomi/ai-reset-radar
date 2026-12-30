@@ -26,7 +26,11 @@
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar.png" alt="今週のリセットカレンダー" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-week.png" alt="今週のリセットカレンダー" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-month.png" alt="今月のリセットカレンダー" width="900"></a>
 </p>
 
 ---
@@ -40,7 +44,7 @@
 
 ## 🖼️ カレンダー画像
 
-デプロイのたびに今週のカレンダーの PNG を固定 URL に保存します：`https://jaylooloomi.github.io/ai-reset-radar/calendar.png`
+デプロイのたびに今週と今月のカレンダーの PNG を固定 URL に保存します：`calendar-week.png` / `calendar-month.png`（`calendar.png` は週カレンダーのまま）
 
 ## 🎯 対象範囲
 

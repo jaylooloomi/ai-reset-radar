@@ -26,7 +26,11 @@
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar.png" alt="이번 주 리셋 캘린더" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-week.png" alt="이번 주 리셋 캘린더" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-month.png" alt="이번 달 리셋 캘린더" width="900"></a>
 </p>
 
 ---
@@ -41,7 +45,7 @@
 
 ## 🖼️ 캘린더 이미지
 
-배포할 때마다 이번 주 캘린더 PNG를 고정 주소에 저장합니다: `https://jaylooloomi.github.io/ai-reset-radar/calendar.png`
+배포할 때마다 이번 주·이번 달 캘린더 PNG를 고정 주소에 저장합니다: `calendar-week.png` / `calendar-month.png`(`calendar.png`는 주간 캘린더 그대로)
 
 ## 🎯 범위
 
