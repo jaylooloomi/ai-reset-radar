@@ -108,7 +108,8 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
   position: relative;
   display: flex;
   flex-direction: column;
-  height: var(--day-h);
+  /* Grows to fit all its events, so none is hidden; the content sizes are language-independent. */
+  min-height: var(--day-h);
   min-width: 0;
   background: var(--card);
   border: 1px solid var(--line);
@@ -135,7 +136,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
   color: var(--bg);
 }
 
-.chips { display: flex; flex-direction: column; gap: 4px; flex: 1 1 0; min-height: 0; overflow-y: auto; }
+.chips { display: flex; flex-direction: column; gap: 4px; flex: 1 0 auto; }
 
 .chip {
   flex: none;
@@ -174,7 +175,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
 
 /* ---------- month view ---------- */
 
-.calendar.month { --day-h: 128px; gap: 6px; }
+.calendar.month { --day-h: 112px; gap: 6px; }
 .wkhead { text-align: center; font-size: 0.85rem; font-weight: 600; color: var(--muted); overflow: hidden; }
 .calendar.month .day { padding: 6px 6px 4px; }
 .calendar.month .day.out { opacity: 0.4; }
