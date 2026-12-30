@@ -237,6 +237,18 @@
     return p ? p.color : "#888888";
   }
 
+  // Text color that stays readable on the provider's fill.
+  function providerText(key) {
+    const hex = providerColor(key).replace("#", "");
+    const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255);
+    const lin = (v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
+    const lum = 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+    // Pick whichever text color gives more contrast (WCAG formula).
+    const white = 1.05 / (lum + 0.05);
+    const dark = (lum + 0.05) / (0.0065 + 0.05);
+    return dark > white ? "#111318" : "#ffffff";
+  }
+
   function providerName(key) {
     const p = data.providers[key];
     return p ? p.name.replace(/ \(.*\)$/, "") : key;
@@ -276,6 +288,7 @@
   function chip(ev) {
     const c = el("div", `chip type-${ev.type} status-${ev.status} conf-${ev.confidence}`);
     c.style.setProperty("--pc", providerColor(ev.provider));
+    c.style.setProperty("--pt", providerText(ev.provider));
     c.title = `${label(ev.title)} · ${t("status")[ev.status]} · ${t("confidenceLabel")} ${t("confidence")[ev.confidence]}`;
     c.append(el("span", "pname", providerName(ev.provider)));
     c.append(el("span", "ptime", hhmm(pointTime(ev))));
@@ -322,6 +335,7 @@
         }
         const b = el("div", `bar ${ev.type === "reset_offer" ? "dashed" : "solid"}`);
         b.style.setProperty("--pc", providerColor(ev.provider));
+        b.style.setProperty("--pt", providerText(ev.provider));
         if (key === first) b.classList.add("first");
         if (key === last) b.classList.add("last");
         const showText = key === first || i === 0;

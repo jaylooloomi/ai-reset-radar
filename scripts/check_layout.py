@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Check that switching language does not move or resize anything.
+
+Opens the built site in headless Chromium at a desktop and a phone width,
+renders it in zh-TW, en, ja and ko, records the box of every layout element,
+and compares each language with zh-TW. The footer may change height, so only
+its top edge is compared.
+
+Usage: python3 scripts/check_layout.py <site-dir> [--tolerance 0.5]
+Exit code 1 if any box differs by more than the tolerance (in CSS pixels).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from screenshot import serve  # noqa: E402
+
+LANGS = ["zh-TW", "en", "ja", "ko"]
+WIDTHS = [1280, 390]
+SELECTORS = [
+    "header.top", ".brand img", ".brand-text h1", ".brand-text .sub", "#prev", "#today", "#next",
+    "[data-lang]", "#range", "#legend", "#legend li", ".day", ".dhead", ".dname", ".ddate", ".dtoday",
+    ".chip", ".chip .pname", ".chip .ptime", ".chip .ptag", ".bar", ".list h3", "#events li",
+    "#events .row", "#events .when", "#events .badge", "#events .etitle", "#events .enote", "#events .srcs",
+]
+
+JS = """(sels) => {
+  const out = {};
+  for (const s of sels) {
+    out[s] = [...document.querySelectorAll(s)].map((n) => {
+      const r = n.getBoundingClientRect();
+      return [r.x, r.y + window.scrollY, r.width, r.height].map((v) => Math.round(v * 10) / 10);
+    });
+  }
+  const f = document.querySelector("footer.about").getBoundingClientRect();
+  out["footer.about (top)"] = [[0, Math.round((f.y + window.scrollY) * 10) / 10, 0, 0]];
+  return out;
+}"""
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("site")
+    ap.add_argument("--tolerance", type=float, default=0.5)
+    ap.add_argument("--hash", default="", help="week to show, e.g. #2026-12-21")
+    args = ap.parse_args()
+
+    from playwright.sync_api import sync_playwright
+
+    httpd, port = serve(Path(args.site).resolve())
+    problems: list[str] = []
+    summary = {}
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            for width in WIDTHS:
+                boxes = {}
+                for lang in LANGS:
+                    page = browser.new_page(viewport={"width": width, "height": 900}, locale=lang, timezone_id="Asia/Taipei")
+                    page.goto(f"http://127.0.0.1:{port}/index.html?lang={lang}{args.hash}", wait_until="networkidle")
+                    page.wait_for_function("document.querySelectorAll('#calendar .day').length === 7", timeout=15000)
+                    page.evaluate("document.fonts && document.fonts.ready")
+                    boxes[lang] = page.evaluate(JS, SELECTORS)
+                    page.close()
+                base = boxes["zh-TW"]
+                worst = 0.0
+                for lang in LANGS[1:]:
+                    for sel, items in base.items():
+                        other = boxes[lang].get(sel, [])
+                        if len(other) != len(items):
+                            problems.append(f"{width}px {lang} {sel}: {len(other)} boxes vs {len(items)} in zh-TW")
+                            continue
+                        for i, (a, b) in enumerate(zip(items, other)):
+                            d = max(abs(x - y) for x, y in zip(a, b))
+                            worst = max(worst, d)
+                            if d > args.tolerance:
+                                problems.append(f"{width}px {lang} {sel}[{i}]: zh-TW {a} vs {b}")
+                summary[f"{width}px"] = {"boxes_per_language": sum(len(v) for v in base.values()), "max_diff_px": worst}
+            browser.close()
+    finally:
+        httpd.shutdown()
+
+    print(json.dumps(summary, ensure_ascii=False))
+    if problems:
+        for line in problems[:60]:
+            print("shift:", line)
+        print(f"\n{len(problems)} box(es) move when the language changes")
+        return 1
+    print("ok: no box moves or resizes between zh-TW, en, ja and ko")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

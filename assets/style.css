@@ -6,29 +6,19 @@
   The footer is last on the page, so its height change moves nothing.
 */
 :root {
-  --bg: #f7f7f5;
-  --card: #ffffff;
-  --text: #1d1d1f;
-  --muted: #6b6b70;
-  --line: #e3e3e0;
-  --today: #1d1d1f;
+  /* Dark by default: dark week cells, solid provider colors. */
+  --bg: #0f1115;
+  --card: #1a1d24;
+  --text: #eceef2;
+  --muted: #9aa1ad;
+  --line: #2a2f3a;
+  --today: #ffffff;
   --radius: 12px;
   --lh: 1.5;
   --day-h: 208px;
   --chip-h: 24px;
   --bar-h: 18px;
-  color-scheme: light dark;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #131316;
-    --card: #1c1c20;
-    --text: #ececef;
-    --muted: #9a9aa2;
-    --line: #2e2e34;
-    --today: #f5f5f7;
-  }
+  color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -146,7 +136,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
   overflow: hidden;
 }
 /* Same outer size when framed: the frame is drawn with a shadow, not a thicker border. */
-.day.today { border-color: var(--today); box-shadow: inset 0 0 0 1px var(--today); }
+.day.today { border-color: var(--today); box-shadow: inset 0 0 0 1px var(--today), 0 0 0 1px var(--today); }
 
 .dhead {
   display: flex;
@@ -194,20 +184,22 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
   font-size: 0.8rem;
   padding: 0 6px;
   border-radius: 6px;
-  border-left: 4px solid var(--pc);
-  background: color-mix(in srgb, var(--pc) 14%, transparent);
+  border: 1px solid var(--pc);
+  background: var(--pc);
+  color: var(--pt);
   white-space: nowrap;
   overflow: hidden;
 }
-.chip .pname { font-weight: 600; color: var(--pc); flex: none; }
+.chip .pname { font-weight: 700; flex: none; }
 .chip .ptime { font-variant-numeric: tabular-nums; flex: none; }
-.chip .ptag { font-size: 0.7rem; color: var(--muted); min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.chip .ptag { font-size: 0.7rem; opacity: 0.85; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .chip .ptag:not(.q) { flex: 0 0 4.8em; }
 .chip .ptag.q { flex: none; }
+/* Announced or predicted: dashed frame in the provider color, no fill. */
 .chip.status-predicted, .chip.status-announced {
   background: transparent;
   border: 1px dashed var(--pc);
-  border-left: 4px solid var(--pc);
+  color: var(--pc);
 }
 .chip.type-announcement { opacity: 0.85; }
 
@@ -220,7 +212,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  color: #fff;
+  color: var(--pt);
   background: var(--pc);
 }
 .bar.spacer { background: transparent; }

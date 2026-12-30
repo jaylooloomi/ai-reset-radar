@@ -20,9 +20,13 @@
   <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img alt="라이브 페이지" src="https://img.shields.io/badge/라이브-GitHub%20Pages-222?logo=github"></a>
   <a href="../../actions/workflows/pages.yml"><img alt="Pages 배포" src="https://github.com/jaylooloomi/ai-reset-radar/actions/workflows/pages.yml/badge.svg"></a>
   <img alt="Codex" src="https://img.shields.io/badge/Codex-추적%20중-10a37f?logo=openai&logoColor=white">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-추적%20중-d97757?logo=anthropic&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-추적%20중-4285f4?logo=googlegemini&logoColor=white">
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-추적%20중-7c3aed?logo=anthropic&logoColor=white">
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-추적%20중-f59e0b?logo=googlegemini&logoColor=white">
   <a href="LICENSE"><img alt="라이선스 MIT" src="https://img.shields.io/badge/라이선스-MIT-blue"></a>
+</p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar.png" alt="이번 주 리셋 캘린더" width="900"></a>
 </p>
 
 ---
