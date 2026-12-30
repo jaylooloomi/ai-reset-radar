@@ -190,8 +190,11 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
 /* ---------- event list ---------- */
 
 .list h3 { margin: 28px 0 8px; font-size: 1rem; overflow: hidden; }
+.list ul.rules { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+.list ul.rules li { align-content: start; }
+.rtext { overflow: hidden; font-size: 0.9rem; }
 .list ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.list li {
+.list li, .list ul.rules li {
   display: grid;
   row-gap: 4px;
   background: var(--card);

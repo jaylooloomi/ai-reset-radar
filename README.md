@@ -41,6 +41,8 @@
 - 📅 **Week and month views, Monday to Sunday.** Each day lists small colored tags such as `Codex 08:04`, `Gemini 05:11`.
 - 🟧 **Double usage bars.** A promo period, like Claude's holiday 2x usage, is drawn as a bar under the days it covers.
 - 🔲 **Today is framed**, so you can see at a glance what already happened this week.
+- 📚 **History back to spring 2026** (about 60 Codex, 20 Claude and 30 Gemini events), timed from the official posts.
+- 📏 **Standing rules** per plan (5-hour and weekly limits, banked resets), each with its source.
 - 🔗 **Every event links to its public source** (an official help page or the provider staff's public post).
 - 🌐 Page in Traditional Chinese, English, Japanese and Korean, with a fixed layout so switching language never moves anything.
 

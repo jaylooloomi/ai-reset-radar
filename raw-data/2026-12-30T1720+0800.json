@@ -1,0 +1,3158 @@
+{
+  "$schema": "../data/resets.schema.json",
+  "schema_version": 1,
+  "updated_at": "2026-12-30T09:20:00Z",
+  "display_timezone": "Asia/Taipei",
+  "providers": {
+    "codex": {
+      "name": "Codex",
+      "vendor": "OpenAI",
+      "color": "#10a37f"
+    },
+    "claude": {
+      "name": "Claude",
+      "vendor": "Anthropic",
+      "color": "#7c3aed"
+    },
+    "gemini": {
+      "name": "Gemini (Antigravity)",
+      "vendor": "Google",
+      "color": "#f59e0b"
+    }
+  },
+  "events": [
+    {
+      "id": "claude-2026-04-16-full-612154",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-04-16T20:02:04Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 全站重置",
+        "en": "Claude reset for everyone",
+        "ja": "Claude 全体リセット",
+        "ko": "Claude 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2044868953206612154",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-04-23-full-287223",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-04-23T17:44:48Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 全站重置",
+        "en": "Claude reset for everyone",
+        "ja": "Claude 全体リセット",
+        "ko": "Claude 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2047371123185287223",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-05-06-limits-228237",
+      "provider": "claude",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-05-06T16:36:21Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude Pro、Max 的 5 小時上限加倍，取消尖峰時段縮減",
+        "en": "Claude doubles 5-hour limits on Pro and Max and drops the peak-hours cut",
+        "ja": "Claude、Pro・Max の 5 時間枠を 2 倍にし、ピーク時の削減を廃止",
+        "ko": "Claude, Pro·Max 5시간 한도 2배, 피크 시간 감축 폐지"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2052064938840228237",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-05-13-limits-934564",
+      "provider": "claude",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-05-13T19:07:51Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 每週上限提高 50%（到 7/13）",
+        "en": "Claude weekly limits 50% higher (through Jul 13)",
+        "ja": "Claude の週間枠を 50% 増量（7/13 まで）",
+        "ko": "Claude 주간 한도 50% 상향(7/13까지)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2054639777685934564",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-05-15-full-308703",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-05-15T18:00:14Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 全站重置",
+        "en": "Claude reset for everyone",
+        "ja": "Claude 全体リセット",
+        "ko": "Claude 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2055347539923308703",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-05-21-full-422922",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-05-21T05:25:12Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "只限付費方案。 時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Paid plans only. Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "有料プランのみ。 時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "유료 요금제만 해당. 시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2057331857755422922",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-05-21-limit-978755",
+      "provider": "gemini",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-05-21T21:35:43Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity 額度規則調整（非重置）",
+        "en": "Antigravity quota rules changed (not a reset)",
+        "ja": "Antigravity の枠ルール変更（リセットではない）",
+        "ko": "Antigravity 한도 규칙 변경(리셋 아님)"
+      },
+      "note": {
+        "zh-TW": "只限付費方案。 時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Paid plans only. Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "有料プランのみ。 時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "유료 요금제만 해당. 시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/googleaidevs/status/2057576093775978755",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-05-22-full-885284",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-05-22T02:55:25Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "只限付費方案。 時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Paid plans only. Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "有料プランのみ。 時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "유료 요금제만 해당. 시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2057656550286885284",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-05-22-limit-393899",
+      "provider": "gemini",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-05-22T04:30:38Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity 額度規則調整（非重置）",
+        "en": "Antigravity quota rules changed (not a reset)",
+        "ja": "Antigravity の枠ルール変更（リセットではない）",
+        "ko": "Antigravity 한도 규칙 변경(리셋 아님)"
+      },
+      "note": {
+        "zh-TW": "只限付費方案。 時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Paid plans only. Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "有料プランのみ。 時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "유료 요금제만 해당. 시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/googleaidevs/status/2057680511217393899",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-05-22-full-882949",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-05-22T19:44:59Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2057910616153882949",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-05-25-full-966758",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-05-25T02:43:04Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2058740603563966758",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-06-01-part-893055",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "per_account",
+      "start": "2026-06-01T17:35:01Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 部分方案重置",
+        "en": "Claude reset for some plans or users",
+        "ja": "Claude 一部プラン・ユーザーのリセット",
+        "ko": "Claude 일부 요금제·사용자 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2061501787769893055",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-06-02-full-441735",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-06-02T23:59:43Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2061960989143441735",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-06-04-reset-802523",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-06-04T00:25:58Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2062329981548802523",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-06-09-full-852643",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-06-09T21:48:01Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 全站重置",
+        "en": "Claude reset for everyone",
+        "ja": "Claude 全体リセット",
+        "ko": "Claude 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2064464557951852643",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-06-11-full-830019",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-06-11T19:47:37Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_anshulr/status/2065159034869830019",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-06-13-full-646006",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-06-13T02:24:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 全站重置",
+        "en": "Claude reset for everyone",
+        "ja": "Claude 全体リセット",
+        "ko": "Claude 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2065621176735646006",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-06-18-reset-622521",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-06-18T00:10:10Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2067399435009622521",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-06-19-part-352929",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "per_account",
+      "start": "2026-06-19T02:50:28Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 部分方案重置",
+        "en": "Claude reset for some plans or users",
+        "ja": "Claude 一部プラン・ユーザーのリセット",
+        "ko": "Claude 일부 요금제·사용자 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2067802163498352929",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-06-19-full-069058",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-06-19T19:31:37Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2068054113104069058",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-06-20-full-426676",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-06-20T00:05:06Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 全站重置",
+        "en": "Claude reset for everyone",
+        "ja": "Claude 全体リセット",
+        "ko": "Claude 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2068122937308426676",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-06-26-reset-405046",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-06-26T23:39:48Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2070653282440405046",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-06-28-banked-319742",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-06-28T23:54:07Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2071381664853319742",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-06-29-reset-053227",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-06-29T23:39:41Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2071740419030053227",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-07-01-full-288665",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-01T21:16:35Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 全站重置",
+        "en": "Claude reset for everyone",
+        "ja": "Claude 全体リセット",
+        "ko": "Claude 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2072429181565288665",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-07-09-full-706215",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-09T18:01:18Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 全站重置",
+        "en": "Claude reset for everyone",
+        "ja": "Claude 全体リセット",
+        "ko": "Claude 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2075279141352706215",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-09-reset-940337",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-09T21:24:11Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2075330198887940337",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-10-reset-700120",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-10T17:59:43Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2075641131002700120",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-11-reset-274448",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-11T05:54:25Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2075820987833274448",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-12-banked-408112",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-07-12T21:28:59Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2076418567143408112",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-13-banked-338203",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-07-13T18:29:31Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2076735790567338203",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-14-reset-986427",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-14T19:34:54Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2077114635308986427",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-07-16-full-770467",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-16T03:58:48Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 全站重置",
+        "en": "Claude reset for everyone",
+        "ja": "Claude 全体リセット",
+        "ko": "Claude 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2077603834453770467",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-16-reset-188198",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-16T04:14:09Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2077607697487188198",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-18-reset-297917",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-18T03:28:22Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2078320950488297917",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-07-18-limits-324328",
+      "provider": "claude",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-18T16:04:15Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 每週上限提高 50%（到 8/19）",
+        "en": "Claude weekly limits 50% higher (through Aug 19)",
+        "ja": "Claude の週間枠を 50% 増量（8/19 まで）",
+        "ko": "Claude 주간 한도 50% 상향(8/19까지)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2078511173759324328",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-21-reset-886975",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-21T16:47:15Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2079609157934886975",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-07-21-full-994347",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-21T18:34:32Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2079636156589994347",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-25-reset-723984",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-25T19:17:12Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2081096447718723984",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-28-reset-843463",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-28T00:27:37Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2081899343091843463",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-28-reset-933696",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-28T03:09:23Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2081940052154933696",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-07-29-reset-751098",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-07-29T04:09:02Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2082317452755751098",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-08-01-reset-229287",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-01T03:32:37Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2083395449814229287",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-08-08-reset-344823",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-08T20:29:22Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2086188036493344823",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-08-11-reset-857393",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-11T00:28:16Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2086972933566857393",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-08-13-reset-023111",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-13T01:01:37Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2087706104814023111",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-08-18-limits-711646",
+      "provider": "claude",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-18T19:35:49Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 每週上限提高 50% 延長到 8/31",
+        "en": "Claude 50% weekly increase extended through Aug 31",
+        "ja": "Claude の週間枠 50% 増量を 8/31 まで延長",
+        "ko": "Claude 주간 50% 상향 8/31까지 연장"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2089798442306711646",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-08-19-reset-644295",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-19T05:03:48Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2089941380336644295",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-08-22-banked-949999",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-08-22T00:50:36Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2090964822422949999",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-08-24-reset-246890",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-24T00:46:51Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2091688655828246890",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-08-27-reset-116908",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-27T16:35:05Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2093014447833116908",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-08-29-limits-065266",
+      "provider": "claude",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-29T16:47:23Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude Code 標準每週上限自 9/14 起永久提高 25%",
+        "en": "Claude Code standard weekly limits up 25% for good from Sep 14",
+        "ja": "Claude Code の標準週間枠を 9/14 から恒久的に 25% 増量",
+        "ko": "Claude Code 기본 주간 한도 9/14부터 25% 영구 상향"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2093742321473065266",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-08-29-reset-715784",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-29T20:43:34Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2093801758665715784",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-08-31-reset-366730",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-08-31T02:34:27Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2094252447271366730",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-09-01-full-919746",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-09-01T18:35:27Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 全站重置",
+        "en": "Claude reset for everyone",
+        "ja": "Claude 全体リセット",
+        "ko": "Claude 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2094856679250919746",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-09-03-full-806235",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-09-03T17:42:48Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2095568203799806235",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-09-04-part-930677",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "per_account",
+      "start": "2026-09-04T20:08:45Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 部分方案重置",
+        "en": "Claude reset for some plans or users",
+        "ja": "Claude 一部プラン・ユーザーのリセット",
+        "ko": "Claude 일부 요금제·사용자 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/lydiahallie/status/2095967323412930677",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-09-04-banked-401428",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-09-04T20:57:17Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2095979536043401428",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-09-05-banked-237298",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-09-05T00:39:25Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2096035437299237298",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-09-08-reset-246215",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-09-08T04:05:53Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2097174560412246215",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-09-09-banked-370535",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-09-09T18:23:34Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2097752790177370535",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-09-12-reset-612394",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-09-12T08:09:17Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2098685367058612394",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-09-16-full-601229",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-09-16T05:03:03Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2100088051934601229",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-09-22-bank-489554",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-09-22T16:44:06Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 存檔重置（要自己使用）",
+        "en": "Claude banked reset (use it yourself)",
+        "ja": "Claude バンクリセット（自分で使用）",
+        "ko": "Claude 적립 리셋(직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2102438800836489554",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-09-22-banked-247142",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-09-22T18:23:37Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2102463847714247142",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-09-26-reset-610829",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-09-26T18:17:54Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2103911959544610829",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-02-reset-136451",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-02T21:18:48Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2106131810921136451",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-07-reset-600470",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-07T03:35:09Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2107676072871600470",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-07-banked-644711",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-10-07T19:19:17Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2107913674593644711",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-11-reset-782291",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-11T04:01:09Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2109132167112782291",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-13-reset-707513",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-13T05:06:06Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2109873287853707513",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-15-reset-257557",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-15T06:28:13Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2110618732666257557",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-10-16-full-751860",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-16T22:18:52Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2111220356178751860",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-17-reset-289735",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-17T21:12:21Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2111566005684289735",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-20-reset-289678",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-20T06:33:48Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2112432076767289678",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-22-reset-884099",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-22T06:55:54Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2113162413008884099",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-23-reset-562875",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-23T04:47:34Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2113492502355562875",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-25-reset-882932",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-25T06:06:16Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2114237083652882932",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-26-reset-071102",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-26T05:21:22Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2114588174249071102",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-10-28-reset-463244",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-10-28T06:29:38Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 全站重置",
+        "en": "Codex reset for everyone",
+        "ja": "Codex 全体リセット",
+        "ko": "Codex 전체 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2115330127886463244",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-11-01-banked-311254",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-11-01T00:43:20Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2116692529970311254",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-11-01-banked-546764",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-11-01T23:27:20Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2117035794678546764",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-11-06-full-675720",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-11-06T23:57:39Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2118855362518675720",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-11-09-bank-550880",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-11-09T19:21:45Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 存檔重置（要自己使用）",
+        "en": "Claude banked reset (use it yourself)",
+        "ja": "Claude バンクリセット（自分で使用）",
+        "ko": "Claude 적립 리셋(직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/bcherny/status/2119873095129550880",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-11-10-bank-321476",
+      "provider": "claude",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-11-10T21:59:58Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 存檔重置（要自己使用）",
+        "en": "Claude banked reset (use it yourself)",
+        "ja": "Claude バンクリセット（自分で使用）",
+        "ko": "Claude 적립 리셋(직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2120275296637321476",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-11-12-banked-451919",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-11-12T21:59:39Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2120999993079451919",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-11-13-full-234957",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-11-13T23:13:18Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2121380918355234957",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-11-17-full-347836",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-11-17T23:38:48Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2122836883877347836",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-11-20-limit-892181",
+      "provider": "gemini",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-11-20T18:38:40Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity 額度規則調整（非重置）",
+        "en": "Antigravity quota rules changed (not a reset)",
+        "ja": "Antigravity の枠ルール変更（リセットではない）",
+        "ko": "Antigravity 한도 규칙 변경(리셋 아님)"
+      },
+      "note": {
+        "zh-TW": "只限付費方案。 時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Paid plans only. Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "有料プランのみ。 時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "유료 요금제만 해당. 시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2123848516581892181",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-11-21-full-161407",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-11-21T09:18:53Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2124070033534161407",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-11-23-full-458207",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-11-23T20:16:58Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2124960419429458207",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-11-24-limit-780867",
+      "provider": "gemini",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-11-24T21:13:53Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity 額度規則調整（非重置）",
+        "en": "Antigravity quota rules changed (not a reset)",
+        "ja": "Antigravity の枠ルール変更（リセットではない）",
+        "ko": "Antigravity 한도 규칙 변경(리셋 아님)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2125337132021780867",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-11-25-limit-712968",
+      "provider": "gemini",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-11-25T17:24:07Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity 額度規則調整（非重置）",
+        "en": "Antigravity quota rules changed (not a reset)",
+        "ja": "Antigravity の枠ルール変更（リセットではない）",
+        "ko": "Antigravity 한도 규칙 변경(리셋 아님)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2125641696377712968",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-11-26-full-311306",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-11-26T07:19:24Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度重置",
+        "en": "Antigravity Gemini quota reset",
+        "ja": "Antigravity の Gemini 枠リセット",
+        "ko": "Antigravity Gemini 한도 리셋"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2125851902009311306",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-11-26-banked-599730",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-11-26T07:26:16Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Codex 存檔重置（要自己在 Settings > Usage 使用）",
+        "en": "Codex banked reset (use it yourself in Settings > Usage)",
+        "ja": "Codex バンクリセット（Settings > Usage で自分で使用）",
+        "ko": "Codex 적립 리셋(Settings > Usage에서 직접 사용)"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2125853628250599730",
+        "https://codexresets.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-12-01-reset",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-01T06:19:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度全員重置",
+        "en": "Antigravity Gemini quota reset for all users",
+        "ja": "Antigravity の Gemini 枠を全ユーザーでリセット",
+        "ko": "Antigravity Gemini 한도 전체 사용자 리셋"
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2127648858826223888",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-02-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-02T04:44:12Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 用量重置（傳播較慢）",
+        "en": "Codex usage reset (slow propagation)",
+        "ja": "Codex 利用枠リセット（反映に時間がかかった）",
+        "ko": "Codex 사용량 리셋(반영 지연)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2127987172976529572",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-03-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-03T07:47:17Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 用量重置（連續第二天）",
+        "en": "Codex usage reset (second day in a row)",
+        "ja": "Codex 利用枠リセット（2 日連続）",
+        "ko": "Codex 사용량 리셋(이틀 연속)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2128395632465576043",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "gemini-2026-12-05-reset",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-05T22:05:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 額度全員重置",
+        "en": "Antigravity Gemini quota reset for all users",
+        "ja": "Antigravity の Gemini 枠を全ユーザーでリセット",
+        "ko": "Antigravity Gemini 한도 전체 사용자 리셋"
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2129336314948681895",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-12-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-12T04:09:55Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 用量重置（新模型發布日）",
+        "en": "Codex usage reset (model launch day)",
+        "ja": "Codex 利用枠リセット（新モデル公開日）",
+        "ko": "Codex 사용량 리셋(새 모델 출시일)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2131602423676641488",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-14-staged-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-14T18:16:00Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 分批重置（Chat 與 Work 額度合併）",
+        "en": "Codex staged reset (Chat and Work limits merged)",
+        "ja": "Codex 段階的リセット（Chat と Work の枠を統合）",
+        "ko": "Codex 단계적 리셋(Chat·Work 한도 통합)"
+      },
+      "note": {
+        "zh-TW": "分批推送，各帳號收到的時間有先後。",
+        "en": "Rolled out account by account, so some accounts got it later.",
+        "ja": "アカウントごとに順次反映され、反映時期に差があります。",
+        "ko": "계정별로 순차 적용되어 적용 시점이 다릅니다."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2132540349994438860",
+        "https://opentherank.com/codex-reset/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-12-18-helium",
+      "provider": "gemini",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-18T17:44:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity 開放 Gemini Helium（非重置）",
+        "en": "Gemini Helium available in Antigravity (not a reset)",
+        "ja": "Antigravity で Gemini Helium が利用可能に（リセットではない）",
+        "ko": "Antigravity에서 Gemini Helium 제공 시작(리셋 아님)"
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2133981701261189459",
+        "https://resetgemini.com/resets/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-19-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-19T22:21:11Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 假期用量重置",
+        "en": "Codex holiday usage reset",
+        "ja": "Codex 年末リセット",
+        "ko": "Codex 연휴 리셋"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2134413765903069224",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "claude-2026-holiday-2x",
+      "provider": "claude",
+      "type": "double_usage",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-21T19:00:00Z",
+      "end": "2027-01-04T00:00:00Z",
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Claude 假期雙倍用量（符合資格的方案）",
+        "en": "Claude holiday 2x usage (eligible plans)",
+        "ja": "Claude 年末年始 2 倍利用（対象プランのみ）",
+        "ko": "Claude 연휴 2배 사용량(대상 요금제)"
+      },
+      "note": {
+        "zh-TW": "限 12/21 10:00 PT 前建立的 Pro、Max、Ultra、Team 與座位制 Enterprise；詳見官方條款。",
+        "en": "Pro, Max, Ultra, Team and seat-based Enterprise created before Dec 21, 10:00 AM PT. See official terms.",
+        "ja": "12/21 10:00 PT より前に作成された Pro、Max、Ultra、Team、席数制 Enterprise が対象。詳細は公式規約を参照。",
+        "ko": "12/21 10:00 PT 이전에 생성된 Pro, Max, Ultra, Team 및 좌석제 Enterprise 대상. 자세한 내용은 공식 약관 참조."
+      },
+      "source_urls": [
+        "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "claude-2026-holiday-reset-offer",
+      "provider": "claude",
+      "type": "reset_offer",
+      "status": "confirmed",
+      "scope": "opt_in",
+      "start": "2026-12-21T19:00:00Z",
+      "end": "2026-12-25T07:59:00Z",
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Claude 一次性手動重置截止",
+        "en": "Claude one-time manual reset deadline",
+        "ja": "Claude 1 回限りの手動リセット期限",
+        "ko": "Claude 1회 수동 리셋 마감"
+      },
+      "note": {
+        "zh-TW": "需自行在 Settings > Usage 使用，不是全站自動重置。開始時間以促銷開始推定。",
+        "en": "Must be used manually in Settings > Usage; not an automatic global reset. Start time assumed to be the promotion start.",
+        "ja": "Settings > Usage で各自が実行する必要があり、全体の自動リセットではありません。開始時刻はキャンペーン開始と推定。",
+        "ko": "Settings > Usage에서 직접 사용해야 하며 전체 자동 리셋이 아닙니다. 시작 시각은 프로모션 시작으로 추정."
+      },
+      "source_urls": [
+        "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "claude-2026-12-21-limits-289000",
+      "provider": "claude",
+      "type": "announcement",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-21T19:45:12Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Claude 宣布假期雙倍用量",
+        "en": "Claude announces holiday 2x usage",
+        "ja": "Claude が年末年始の 2 倍利用を発表",
+        "ko": "Claude 연휴 2배 사용량 발표"
+      },
+      "note": {
+        "zh-TW": "時間取自官方貼文；內容依追蹤站轉錄，未逐則開貼文核對。",
+        "en": "Time taken from the official post; content as transcribed by a tracker, not opened post by post.",
+        "ja": "時刻は公式投稿から取得。内容はトラッカーの転記によるもので、投稿ごとの確認はしていません。",
+        "ko": "시각은 공식 게시물 기준이며, 내용은 추적 사이트 전사를 따랐고 게시물별로 확인하지 않았습니다."
+      },
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2135099285721289000",
+        "https://claude-reset.com/"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "gemini-2026-12-24-reset",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-24T22:51:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity 聖誕額度重置（每週刷新時間不變）",
+        "en": "Antigravity holiday quota reset (weekly refresh time unchanged)",
+        "ja": "Antigravity クリスマス枠リセット（週次更新時刻は変わらず）",
+        "ko": "Antigravity 크리스마스 한도 리셋(주간 갱신 시각 유지)"
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2136233307503525904",
+        "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-25-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-25T22:49:48Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 聖誕重置（大致完成傳播）",
+        "en": "Codex Christmas reset (mostly propagated)",
+        "ja": "Codex クリスマスリセット（ほぼ反映済み）",
+        "ko": "Codex 크리스마스 리셋(대부분 반영)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2136595292728484104",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-26-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-27T01:21:52Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 第二次假期重置（曾卡住後完成）",
+        "en": "Codex second holiday reset (was stuck, then completed)",
+        "ja": "Codex 2 回目の年末リセット（一時停止後に完了）",
+        "ko": "Codex 두 번째 연휴 리셋(지연 후 완료)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2136995950824673692",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-27-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-28T00:04:56Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 第三次假期重置（約 10 到 15 分鐘傳播）",
+        "en": "Codex third holiday reset (10 to 15 minutes to propagate)",
+        "ja": "Codex 3 回目の年末リセット（反映まで 10〜15 分）",
+        "ko": "Codex 세 번째 연휴 리셋(반영까지 10~15분)"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2137338978378641753",
+        "https://codexresets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "gemini-2026-12-28-reset",
+      "provider": "gemini",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-28T21:11:00Z",
+      "end": null,
+      "timezone": "UTC",
+      "title": {
+        "zh-TW": "Antigravity Gemini 再次全員重置",
+        "en": "Antigravity Gemini quota reset again for all users",
+        "ja": "Antigravity の Gemini 枠を再び全ユーザーでリセット",
+        "ko": "Antigravity Gemini 한도 다시 전체 리셋"
+      },
+      "source_urls": [
+        "https://x.com/_mohansolo/status/2137657618319728735",
+        "https://antigravity-resets.com/"
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "codex-2026-12-28-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-29T00:00:00Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 重置（官方預告 PT 16:00 前）",
+        "en": "Codex reset (announced for 4pm PST)",
+        "ja": "Codex リセット（PT 16:00 までと公式予告）",
+        "ko": "Codex 리셋(PT 16:00 전 공식 예고)"
+      },
+      "note": {
+        "zh-TW": "官方預告在 PT 12/28 16:00 前重置；一個追蹤站記錄為全員重置，確切完成時間未公布，尚未交叉確認。",
+        "en": "Announced for 4pm PST on Dec 28; one tracker logged it as a full reset. Exact completion time not published; not cross-checked.",
+        "ja": "PT 12/28 16:00 までのリセットが公式に予告され、1 つのトラッカーが全体リセットとして記録。完了時刻は未公表で、未クロスチェック。",
+        "ko": "PT 12/28 16:00 전 리셋이 공식 예고되었고 추적 사이트 한 곳이 전체 리셋으로 기록. 정확한 완료 시각은 미공개이며 교차 확인 전."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2137685978311720999",
+        "https://gpt-resets.com/resets/2026-12-28",
+        "https://retroaitracker.com/codex/resets/2026-12"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-12-29-announce",
+      "provider": "codex",
+      "type": "announcement",
+      "status": "announced",
+      "scope": "global",
+      "start": "2026-12-29T00:58:05Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 預告「明天」（12/30）再重置",
+        "en": "Codex says another reset is coming \"tomorrow\" (Dec 30 Taiwan time)",
+        "ja": "Codex が「明日」（台湾時間 12/30）の再リセットを予告",
+        "ko": "Codex, '내일'(대만 시간 12/30) 재리셋 예고"
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2137714741552595054",
+        "https://retroaitracker.com/codex/resets/2026-12"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "codex-2026-12-30-reset",
+      "provider": "codex",
+      "type": "reset",
+      "status": "confirmed",
+      "scope": "global",
+      "start": "2026-12-30T01:37:00Z",
+      "end": null,
+      "timezone": "America/Los_Angeles",
+      "title": {
+        "zh-TW": "Codex 重置（PT 18:00 前傳播完成）",
+        "en": "Codex reset (propagated by 6pm PST)",
+        "ja": "Codex リセット（PT 18:00 までに反映）",
+        "ko": "Codex 리셋(PT 18:00까지 반영)"
+      },
+      "note": {
+        "zh-TW": "單一來源（一個追蹤站引用官方貼文），尚未交叉確認。",
+        "en": "Single source (one tracker citing the official post); not cross-checked.",
+        "ja": "単一ソース（公式投稿を引用した 1 つのトラッカー）。未クロスチェック。",
+        "ko": "단일 출처(공식 게시물을 인용한 추적 사이트 한 곳). 교차 확인 전."
+      },
+      "source_urls": [
+        "https://x.com/thsottiaux/status/2138086935554113935",
+        "https://gpt-resets.com/"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "rules": [
+    {
+      "provider": "codex",
+      "plans": "Plus · Business Standard",
+      "text": {
+        "zh-TW": "有 5 小時和每週兩種上限，兩邊都還有額度才能用。5 小時重置不會補回每週額度。",
+        "en": "A 5-hour limit and a weekly limit both apply; you need room in both. The 5-hour reset does not refill the weekly allowance.",
+        "ja": "5 時間枠と週間枠の両方があり、両方に余裕が必要です。5 時間のリセットでは週間枠は戻りません。",
+        "ko": "5시간 한도와 주간 한도가 모두 적용되며 둘 다 남아 있어야 합니다. 5시간 리셋은 주간 한도를 채우지 않습니다."
+      },
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-usage-limits"
+      ]
+    },
+    {
+      "provider": "codex",
+      "plans": "Pro · Business Premium",
+      "text": {
+        "zh-TW": "只有每週上限，沒有 5 小時上限。",
+        "en": "Weekly limit only; no 5-hour limit.",
+        "ja": "週間枠のみで、5 時間枠はありません。",
+        "ko": "주간 한도만 있고 5시간 한도는 없습니다."
+      },
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-usage-limits",
+        "https://learn.chatgpt.com/docs/pricing"
+      ]
+    },
+    {
+      "provider": "codex",
+      "plans": "Plus · Pro · Business",
+      "text": {
+        "zh-TW": "從 12 月起 ChatGPT 和 Codex 共用同一份額度，所以 Codex 重置也等於 ChatGPT 進階功能的額度重置。Instant 一般聊天不限量。重置時間看各自帳號的 Settings > Usage。",
+        "en": "Since December, ChatGPT and Codex share one allowance, so a Codex reset also refills ChatGPT's advanced usage. Instant chats are unlimited. Each account's reset time is in Settings > Usage.",
+        "ja": "12 月から ChatGPT と Codex は同じ枠を共有するため、Codex のリセットは ChatGPT の上位機能の枠にも及びます。Instant の通常チャットは無制限。リセット時刻は各アカウントの Settings > Usage で確認。",
+        "ko": "12월부터 ChatGPT와 Codex가 한도를 공유하므로 Codex 리셋은 ChatGPT 고급 기능 한도에도 적용됩니다. Instant 일반 채팅은 무제한. 리셋 시각은 각 계정의 Settings > Usage에서 확인."
+      },
+      "source_urls": [
+        "https://help.openai.com/en/articles/20001625-understanding-chatgpt-usage-limits"
+      ]
+    },
+    {
+      "provider": "codex",
+      "plans": "Banked reset",
+      "text": {
+        "zh-TW": "存檔重置不會自動生效，要自己在 Settings > Usage 按「Use reset」。用了之後 5 小時和每週額度一起補滿，每週重置日改成約 7 天後（第三方整理，非官方說明）。",
+        "en": "A banked reset does nothing until you press “Use reset” in Settings > Usage. It refills both the 5-hour and weekly limits and moves your weekly reset to about 7 days later (third-party summary, not an official page).",
+        "ja": "バンクリセットは Settings > Usage で「Use reset」を押すまで反映されません。5 時間枠と週間枠が両方戻り、週間リセット日は約 7 日後に移ります（第三者のまとめ、公式ではありません）。",
+        "ko": "적립 리셋은 Settings > Usage에서 ‘Use reset’을 눌러야 적용됩니다. 5시간·주간 한도가 모두 채워지고 주간 리셋일이 약 7일 뒤로 바뀝니다(제3자 정리, 공식 아님)."
+      },
+      "source_urls": [
+        "https://codex-reset.com/banked-reset"
+      ]
+    },
+    {
+      "provider": "claude",
+      "plans": "Pro",
+      "text": {
+        "zh-TW": "用量以 5 小時為一段，每 5 小時重置一次；Claude 和 Claude Code 共用額度。Anthropic 可能另外設每週或每月上限。",
+        "en": "Usage runs in 5-hour sessions that reset every 5 hours, shared between Claude and Claude Code. Anthropic may also apply weekly or monthly caps.",
+        "ja": "利用は 5 時間ごとのセッションで、5 時間ごとにリセット。Claude と Claude Code で共有。週・月の上限が別途かかる場合があります。",
+        "ko": "사용량은 5시간 세션 단위로 5시간마다 리셋되며 Claude와 Claude Code가 공유합니다. 주간·월간 상한이 별도로 적용될 수 있습니다."
+      },
+      "source_urls": [
+        "https://support.claude.com/en/articles/8324991-about-claude-s-pro-plan-usage"
+      ]
+    },
+    {
+      "provider": "claude",
+      "plans": "Max 5x · Max 20x",
+      "text": {
+        "zh-TW": "5 小時從第一則訊息開始算，不是滾動視窗。用量約為 Pro 的 5 倍或 20 倍。",
+        "en": "The 5-hour session starts at your first message; it is not a rolling window. Usage is about 5x or 20x Pro.",
+        "ja": "5 時間は最初のメッセージから数え、ローリング枠ではありません。利用量は Pro の約 5 倍または 20 倍。",
+        "ko": "5시간은 첫 메시지부터 계산하며 롤링 방식이 아닙니다. 사용량은 Pro의 약 5배 또는 20배."
+      },
+      "source_urls": [
+        "https://support.anthropic.com/en/articles/11014257-about-claude-max-plan-usage"
+      ]
+    },
+    {
+      "provider": "claude",
+      "plans": "Pro · Max · Ultra · Team",
+      "text": {
+        "zh-TW": "假期雙倍用量到台灣時間 1/4 08:00 結束，之後恢復一般上限。結束後的安排目前未公布。",
+        "en": "Holiday 2x usage ends Jan 4, 08:00 Taiwan time, then normal limits return. Nothing has been announced for after that.",
+        "ja": "年末年始の 2 倍利用は台湾時間 1/4 08:00 に終了し、通常の枠に戻ります。その後の予定は未発表です。",
+        "ko": "연휴 2배 사용량은 대만 시간 1/4 08:00에 끝나고 일반 한도로 돌아갑니다. 이후 일정은 미발표입니다."
+      },
+      "source_urls": [
+        "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "plans": "Google AI Pro · Ultra",
+      "text": {
+        "zh-TW": "每 5 小時補一次，直到用完每週上限；每週上限用完後要等每週刷新。Google 沒有公布上限大小。（第三方整理 Google 方案頁）",
+        "en": "Quota refreshes every 5 hours until the weekly limit is reached, then waits for the weekly refresh. Google does not publish the sizes. (Third-party summary of Google's plans page)",
+        "ja": "5 時間ごとに回復し、週間上限に達すると週次の更新待ち。上限の量は非公開。（Google のプランページを第三者がまとめたもの）",
+        "ko": "5시간마다 회복되며 주간 상한에 도달하면 주간 갱신을 기다려야 합니다. 한도 크기는 비공개. (Google 요금제 페이지의 제3자 정리)"
+      },
+      "source_urls": [
+        "https://resetgemini.com/antigravity-quota/"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "plans": "Free · Google AI Plus",
+      "text": {
+        "zh-TW": "沒有 5 小時補充，只有每週刷新。每個模型群組各自計算。",
+        "en": "No 5-hour refresh; weekly refresh only. Each model group has its own meter.",
+        "ja": "5 時間の回復はなく、週次の更新のみ。モデル群ごとに別計算。",
+        "ko": "5시간 회복 없이 주간 갱신만 있습니다. 모델 그룹마다 따로 계산됩니다."
+      },
+      "source_urls": [
+        "https://resetgemini.com/antigravity-quota/"
+      ]
+    },
+    {
+      "provider": "gemini",
+      "plans": "All plans",
+      "text": {
+        "zh-TW": "全站重置不會改動你的每週刷新時間；Google 沒有固定的重置排程，都是臨時宣布。",
+        "en": "A global reset does not move your weekly refresh time; Google has no fixed reset schedule and announces resets ad hoc.",
+        "ja": "全体リセットでも週次の更新時刻は変わりません。Google に定期的なリセット予定はなく、その都度発表されます。",
+        "ko": "전체 리셋은 주간 갱신 시각을 바꾸지 않으며, Google은 정해진 리셋 일정 없이 그때그때 발표합니다."
+      },
+      "source_urls": [
+        "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+        "https://resetgemini.com/resets/"
+      ]
+    }
+  ]
+}
