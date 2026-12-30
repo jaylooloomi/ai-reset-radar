@@ -20,13 +20,29 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from screenshot import serve  # noqa: E402
 
 LANGS = ["zh-TW", "en", "ja", "ko"]
-WIDTHS = [1280, 390]
+WIDTHS = [1440, 1280, 1101, 1100, 390]
 SELECTORS = [
     "header.top", ".brand img", ".brand-text h1", ".brand-text .sub", "#prev", "#today", "#next",
-    "[data-lang]", "#range", "#legend", "#legend li", ".day", ".dhead", ".dname", ".ddate", ".dtoday",
+    "[data-lang]", "#range", "#legend", "#legend li", ".ltext", ".day", ".dhead", ".dname", ".ddate", ".dtoday",
     ".chip", ".chip .pname", ".chip .ptime", ".chip .ptag", ".bar", ".list h3", "#events li",
     "#events .row", "#events .when", "#events .badge", "#events .etitle", "#events .enote", "#events .srcs",
 ]
+
+# Any element that clips its content and has more content than room is cut text.
+CUT_JS = """() => {
+  const cut = [];
+  for (const n of document.querySelectorAll("header *, main *")) {
+    if (n.closest("footer")) continue;
+    if (n.matches(".chips, .day, .bars")) continue;
+    const cs = getComputedStyle(n);
+    const clips = cs.overflowX !== "visible" || cs.overflowY !== "visible" || cs.textOverflow === "ellipsis";
+    if (!clips || !n.textContent.trim()) continue;
+    if (n.scrollWidth > n.clientWidth + 1 || n.scrollHeight > n.clientHeight + 1) {
+      cut.push(`${n.tagName.toLowerCase()}.${[...n.classList].join(".")} "${n.textContent.trim().slice(0, 40)}" ${n.scrollWidth}x${n.scrollHeight} in ${n.clientWidth}x${n.clientHeight}`);
+    }
+  }
+  return cut;
+}"""
 
 JS = """(sels) => {
   const out = {};
@@ -65,6 +81,8 @@ def main() -> int:
                     page.wait_for_function("document.querySelectorAll('#calendar .day').length === 7", timeout=15000)
                     page.evaluate("document.fonts && document.fonts.ready")
                     boxes[lang] = page.evaluate(JS, SELECTORS)
+                    for c in page.evaluate(CUT_JS):
+                        problems.append(f"{width}px {lang} cut text: {c}")
                     page.close()
                 base = boxes["zh-TW"]
                 worst = 0.0
@@ -88,9 +106,9 @@ def main() -> int:
     if problems:
         for line in problems[:60]:
             print("shift:", line)
-        print(f"\n{len(problems)} box(es) move when the language changes")
+        print(f"\n{len(problems)} problem(s): boxes that move or text that is cut")
         return 1
-    print("ok: no box moves or resizes between zh-TW, en, ja and ko")
+    print("ok: no box moves or resizes between zh-TW, en, ja and ko, and no text is cut")
     return 0
 
 
