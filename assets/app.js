@@ -130,7 +130,7 @@
   let lang = pickLang();
   let data = null;
   let cursorKey = null; // a "YYYY-MM-DD" inside the week or month shown
-  let view = pickView(); // "week" or "month"
+  let view = pickView(); // "month" (default) or "week"
 
   const $ = (id) => document.getElementById(id);
 
@@ -149,7 +149,8 @@
   function pickView() {
     const forced = new URLSearchParams(location.search).get("view");
     if (forced === "week" || forced === "month") return forced;
-    return safeStorage("get", "view") === "month" ? "month" : "week";
+    // The page always opens on the month; the week stays one click (or ?view=week) away.
+    return "month";
   }
 
   function safeStorage(op, key, value) {
@@ -655,8 +656,8 @@
   function go(key) {
     cursorKey = key;
     const params = new URLSearchParams(location.search);
-    // Keep the month view in the address, so a reload or a shared link stays on the month.
-    if (view === "month") params.set("view", "month");
+    // Month is the default; keep the week view in the address, so a reload or a shared link stays on the week.
+    if (view === "week") params.set("view", "week");
     else params.delete("view");
     const q = params.toString() ? `?${params}` : "";
     const hash = isCurrent(key) ? "" : view === "week" ? `#${mondayOf(key)}` : `#${key.slice(0, 7)}`;
@@ -672,7 +673,6 @@
       const next = b.getAttribute("data-view");
       if (next === view) return;
       view = next;
-      safeStorage("set", "view", view);
       go(cursorKey);
     });
   });
