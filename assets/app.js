@@ -17,7 +17,6 @@
       viewWeek: "週",
       viewMonth: "月",
       thisMonth: "本月事件",
-      banked: "存檔重置，要自己使用",
       rulesTitle: "固定規則",
       prevWeek: "上一週",
       nextWeek: "下一週",
@@ -46,7 +45,6 @@
       viewWeek: "Week",
       viewMonth: "Month",
       thisMonth: "Events this month",
-      banked: "Banked, use it yourself",
       rulesTitle: "Standing rules",
       prevWeek: "Previous week",
       nextWeek: "Next week",
@@ -75,7 +73,6 @@
       viewWeek: "週",
       viewMonth: "月",
       thisMonth: "今月のイベント",
-      banked: "バンク、自分で使用",
       rulesTitle: "固定ルール",
       prevWeek: "前の週",
       nextWeek: "次の週",
@@ -104,7 +101,6 @@
       viewWeek: "주",
       viewMonth: "월",
       thisMonth: "이번 달 이벤트",
-      banked: "적립, 직접 사용",
       rulesTitle: "고정 규칙",
       prevWeek: "이전 주",
       nextWeek: "다음 주",
@@ -130,7 +126,7 @@
   let lang = pickLang();
   let data = null;
   let cursorKey = null; // a "YYYY-MM-DD" inside the week or month shown
-  let view = pickView(); // "week" or "month"
+  let view = pickView(); // "month" (default) or "week"
 
   const $ = (id) => document.getElementById(id);
 
@@ -149,7 +145,8 @@
   function pickView() {
     const forced = new URLSearchParams(location.search).get("view");
     if (forced === "week" || forced === "month") return forced;
-    return safeStorage("get", "view") === "month" ? "month" : "week";
+    // The page always opens on the month; the week stays one click (or ?view=week) away.
+    return "month";
   }
 
   function safeStorage(op, key, value) {
@@ -394,14 +391,12 @@
   function chipTag(d, ev) {
     const parts = [];
     if (ev.type !== "reset") parts.push(d.types[ev.type]);
-    // A banked reset is granted at this time but each user applies it later, so it is not a refill.
-    else if (ev.scope === "opt_in") parts.push(d.banked);
     if (ev.status === "predicted") parts.push(d.status.predicted);
     return parts.join(" · ");
   }
 
   function chip(ev) {
-    const c = el("div", `chip type-${ev.type} status-${ev.status} conf-${ev.confidence} scope-${ev.scope}`);
+    const c = el("div", `chip type-${ev.type} status-${ev.status} conf-${ev.confidence}`);
     c.style.setProperty("--pc", providerColor(ev.provider));
     c.style.setProperty("--pt", providerText(ev.provider));
     c.title = `${label(ev.title)} · ${t("status")[ev.status]} · ${t("confidenceLabel")} ${t("confidence")[ev.confidence]}`;
@@ -655,8 +650,8 @@
   function go(key) {
     cursorKey = key;
     const params = new URLSearchParams(location.search);
-    // Keep the month view in the address, so a reload or a shared link stays on the month.
-    if (view === "month") params.set("view", "month");
+    // Month is the default; keep the week view in the address, so a reload or a shared link stays on the week.
+    if (view === "week") params.set("view", "week");
     else params.delete("view");
     const q = params.toString() ? `?${params}` : "";
     const hash = isCurrent(key) ? "" : view === "week" ? `#${mondayOf(key)}` : `#${key.slice(0, 7)}`;
@@ -672,7 +667,6 @@
       const next = b.getAttribute("data-view");
       if (next === view) return;
       view = next;
-      safeStorage("set", "view", view);
       go(cursorKey);
     });
   });
