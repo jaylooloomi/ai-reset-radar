@@ -153,7 +153,7 @@ main { max-width: 1200px; margin: 0 auto; padding: 0 16px 40px; }
 .chip .pq { font-weight: 700; }
 .chip .ptag { font-size: 0.7rem; opacity: 0.9; overflow: hidden; }
 /* Announced or predicted: dashed frame in the provider color, no fill. */
-.chip.status-predicted, .chip.status-announced, .chip.scope-opt_in { background: transparent; border: 1px dashed var(--pc); color: var(--pc); }
+.chip.status-predicted, .chip.status-announced { background: transparent; border: 1px dashed var(--pc); color: var(--pc); }
 .chip.type-announcement { opacity: 0.85; }
 
 .bars { display: flex; flex-direction: column; gap: 3px; margin: 6px -8px 0; flex: none; }
