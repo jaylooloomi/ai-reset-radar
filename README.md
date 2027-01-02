@@ -9,29 +9,29 @@
 </p>
 
 <p align="center">
-  <b>English</b> ·
-  <a href="README.zh-TW.md">繁體中文</a> ·
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a>
+  <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <img alt="platform: web | GitHub Pages" src="https://img.shields.io/badge/platform-web%20%7C%20GitHub%20Pages-lightgrey">
+  <img alt="Python: 3" src="https://img.shields.io/badge/Python-3-3776AB">
+  <a href="README.zh-TW.md"><img alt="lang: 繁體中文" src="https://img.shields.io/badge/lang-繁體中文-green"></a>
+  <a href="README.zh-CN.md"><img alt="lang: 简体中文" src="https://img.shields.io/badge/lang-简体中文-green"></a>
+  <a href="README.ja.md"><img alt="lang: 日本語" src="https://img.shields.io/badge/lang-日本語-green"></a>
+  <a href="README.ko.md"><img alt="lang: 한국어" src="https://img.shields.io/badge/lang-한국어-green"></a>
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img alt="Live page" src="https://img.shields.io/badge/live-GitHub%20Pages-222?logo=github"></a>
-  <a href="../../actions/workflows/pages.yml"><img alt="Validate data" src="https://github.com/jaylooloomi/ai-reset-radar/actions/workflows/pages.yml/badge.svg"></a>
-  <img alt="Codex" src="https://img.shields.io/badge/Codex-tracked-ffffff?logo=openai&logoColor=black">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-tracked-f59e0b?logo=anthropic&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-tracked-7c3aed?logo=googlegemini&logoColor=white">
-  <img alt="Time zone" src="https://img.shields.io/badge/time%20zone-Asia%2FTaipei-555">
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <img src="docs/images/hero.webp" alt="AI Reset Radar: a radar sweeping over a reset calendar" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-week.png" alt="This week's reset calendar" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><b>Open the live calendar</b></a>
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-month.png" alt="This month's reset calendar" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week&lang=en"><img src="docs/screenshots/calendar-week.en.png" alt="This week's reset calendar" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month&lang=en"><img src="docs/screenshots/calendar-month.en.png" alt="This month's reset calendar" width="900"></a>
 </p>
 
 ---
@@ -137,4 +137,4 @@ This project is not affiliated with OpenAI, Anthropic or Google. Product names a
 
 ## 📄 License
 
-[MIT](LICENSE)
+[MIT](LICENSE). MIT: free to use, modify and use commercially, as long as you keep the author and a link to the source. MIT covers this project's own code only; third-party names, marks and linked material keep their own terms.

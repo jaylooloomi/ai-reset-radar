@@ -9,29 +9,29 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> ·
-  <b>繁體中文</b> ·
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a>
+  <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <img alt="platform: web | GitHub Pages" src="https://img.shields.io/badge/platform-web%20%7C%20GitHub%20Pages-lightgrey">
+  <img alt="Python: 3" src="https://img.shields.io/badge/Python-3-3776AB">
+  <a href="README.md"><img alt="lang: English" src="https://img.shields.io/badge/lang-English-green"></a>
+  <a href="README.zh-CN.md"><img alt="lang: 简体中文" src="https://img.shields.io/badge/lang-简体中文-green"></a>
+  <a href="README.ja.md"><img alt="lang: 日本語" src="https://img.shields.io/badge/lang-日本語-green"></a>
+  <a href="README.ko.md"><img alt="lang: 한국어" src="https://img.shields.io/badge/lang-한국어-green"></a>
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img alt="線上頁面" src="https://img.shields.io/badge/線上頁面-GitHub%20Pages-222?logo=github"></a>
-  <a href="../../actions/workflows/pages.yml"><img alt="資料檢查" src="https://github.com/jaylooloomi/ai-reset-radar/actions/workflows/pages.yml/badge.svg"></a>
-  <img alt="Codex" src="https://img.shields.io/badge/Codex-追蹤中-ffffff?logo=openai&logoColor=black">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-追蹤中-f59e0b?logo=anthropic&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-追蹤中-7c3aed?logo=googlegemini&logoColor=white">
-  <img alt="時區" src="https://img.shields.io/badge/時區-Asia%2FTaipei-555">
-  <a href="LICENSE"><img alt="授權 MIT" src="https://img.shields.io/badge/授權-MIT-blue"></a>
+  <img src="docs/images/hero.webp" alt="AI 額度重置雷達：雷達掃過重置月曆" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-week.png" alt="本週重置週曆" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><b>打開線上月曆</b></a>
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-month.png" alt="本月重置月曆" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week&lang=zh-TW"><img src="docs/screenshots/calendar-week.zh-TW.png" alt="本週重置週曆" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month&lang=zh-TW"><img src="docs/screenshots/calendar-month.zh-TW.png" alt="本月重置月曆" width="900"></a>
 </p>
 
 ---
@@ -121,4 +121,4 @@ python3 -m http.server 8000
 
 ## 📄 授權
 
-[MIT](LICENSE)
+[MIT](LICENSE)。MIT，可自由使用、修改、商用，只要附上作者與來源連結即可。MIT 只適用本專案自有程式碼，第三方名稱、商標與連結內容照原授權保留。
