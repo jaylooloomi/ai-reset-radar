@@ -9,28 +9,29 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> ·
-  <a href="README.zh-TW.md">繁體中文</a> ·
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <b>日本語</b> ·
-  <a href="README.ko.md">한국어</a>
+  <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <img alt="platform: web | GitHub Pages" src="https://img.shields.io/badge/platform-web%20%7C%20GitHub%20Pages-lightgrey">
+  <img alt="Python: 3" src="https://img.shields.io/badge/Python-3-3776AB">
+  <a href="README.md"><img alt="lang: English" src="https://img.shields.io/badge/lang-English-green"></a>
+  <a href="README.zh-TW.md"><img alt="lang: 繁體中文" src="https://img.shields.io/badge/lang-繁體中文-green"></a>
+  <a href="README.zh-CN.md"><img alt="lang: 简体中文" src="https://img.shields.io/badge/lang-简体中文-green"></a>
+  <a href="README.ko.md"><img alt="lang: 한국어" src="https://img.shields.io/badge/lang-한국어-green"></a>
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><img alt="公開ページ" src="https://img.shields.io/badge/公開ページ-GitHub%20Pages-222?logo=github"></a>
-  <a href="../../actions/workflows/pages.yml"><img alt="データ検証" src="https://github.com/jaylooloomi/ai-reset-radar/actions/workflows/pages.yml/badge.svg"></a>
-  <img alt="Codex" src="https://img.shields.io/badge/Codex-追跡中-ffffff?logo=openai&logoColor=black">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-追跡中-f59e0b?logo=anthropic&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini%20(Antigravity)-追跡中-7c3aed?logo=googlegemini&logoColor=white">
-  <a href="LICENSE"><img alt="ライセンス MIT" src="https://img.shields.io/badge/ライセンス-MIT-blue"></a>
+  <img src="docs/images/hero.webp" alt="AI Reset Radar：リセットカレンダーを走査するレーダー" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-week.png" alt="今週のリセットカレンダー" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/"><b>公開カレンダーを開く</b></a>
 </p>
 
 <p align="center">
-  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month"><img src="https://jaylooloomi.github.io/ai-reset-radar/calendar-month.png" alt="今月のリセットカレンダー" width="900"></a>
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=week&lang=ja"><img src="docs/screenshots/calendar-week.ja.png" alt="今週のリセットカレンダー" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://jaylooloomi.github.io/ai-reset-radar/?view=month&lang=ja"><img src="docs/screenshots/calendar-month.ja.png" alt="今月のリセットカレンダー" width="900"></a>
 </p>
 
 ---
@@ -69,4 +70,4 @@ python3 scripts/build_latest.py
 
 ## 📄 ライセンス
 
-[MIT](LICENSE)
+[MIT](LICENSE)。MIT：作者名とソースへのリンクを残せば、自由に利用・改変・商用利用できます。MIT が適用されるのは本プロジェクト独自のコードのみで、第三者の名称・商標・リンク先はそれぞれの条件に従います。
